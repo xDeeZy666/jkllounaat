@@ -14,14 +14,14 @@
 <style>
   :root {
     --bg: #f2f6fc; --card: rgba(255,255,255,.9); --text: #141a24; --muted: #5a6475; --line: rgba(0,0,0,.09);
-    --accent: #1f6feb; --accent-soft: rgba(228,239,255,.94); --good: #2b8a3e; --chip: rgba(226,233,245,.92);
+    --accent: #1f6feb; --accent-soft: rgba(228,239,255,.94); --high: #1f6feb; --mid: #6b7584; --low: #d63b3b; --chip: rgba(226,233,245,.92);
     --veil: rgba(242,246,252,.80); --bar: rgba(242,246,252,.84);
     --photo: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Kuokkala_bridge_night_20181112.jpg/1280px-Kuokkala_bridge_night_20181112.jpg");
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
       --bg: #151413; --card: rgba(32,30,28,.86); --text: #f1ede8; --muted: #b0aaa3; --line: rgba(255,255,255,.08);
-      --accent: #4f9bff; --accent-soft: rgba(18,38,72,.88); --good: #69db7c; --chip: rgba(44,41,38,.88);
+      --accent: #4f9bff; --accent-soft: rgba(18,38,72,.88); --high: #5aa5ff; --mid: #9aa3b2; --low: #ff6b6b; --chip: rgba(44,41,38,.88);
       --veil: rgba(16,15,14,.55); --bar: rgba(16,15,14,.72);
     }
   }
@@ -81,7 +81,11 @@
   .nums { text-align: right; white-space: nowrap; }
   .kcal { font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; }
   .kcal small { font-size: 12px; font-weight: 500; color: var(--muted); }
-  .prot { font-size: 13px; color: var(--good); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .prot { font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  /* Tasovärit: sininen = paljon, harmaa = keskitaso, punainen = vähän */
+  .lvl-hi { color: var(--high); }
+  .lvl-mid { color: var(--mid); }
+  .lvl-lo { color: var(--low); }
   .est { font-size: 11px; color: var(--muted); }
   .detail { display: none; margin-top: 10px; border-top: 1px dashed var(--line); padding-top: 8px; font-size: 13px; }
   .card.open .detail { display: block; }
@@ -105,7 +109,8 @@
     <div class="days" id="days" role="tablist"></div>
     <div class="row">
       <div class="seg" role="group" aria-label="Järjestys">
-        <button data-sort="kcal" aria-pressed="true">Energia</button>
+        <button data-sort="score" aria-pressed="true">Paras</button>
+        <button data-sort="kcal" aria-pressed="false">Energia</button>
         <button data-sort="protein" aria-pressed="false">Proteiini</button>
       </div>
       <button class="toggle" id="soups" aria-pressed="true">Piilota keitot</button>
@@ -118,6 +123,12 @@
     Luvut ovat koko annoksen arvioita. Semman ja Sodexon (Nova) ruoissa käytetään ravintolan ilmoittamia arvoja / 100 g,
     Juveneksen (Twist, Curve, Cube) ruoissa ravintoarvot on arvioitu ruokalajin perusteella (merkintä ≈).
     Annoskoot ovat arvioita (pääruoka n. 220 g lisukkeen kanssa, 320 g ilman, lisuke 150 g, kastike 50 g).
+    <br><br>
+    Paras-järjestys huomioi sekä energian että proteiinin: jokainen proteiinigramma lasketaan 8 kcal:n arvoiseksi
+    (enintään 60 g asti), joten esim. 800 kcal / 60 g menee 900 kcal / 30 g:n edelle.
+    <br><br>
+    Värit: <span class="lvl-hi">sininen</span> = paljon (energia vähintään 750 kcal, proteiini vähintään 40 g),
+    <span class="lvl-mid">harmaa</span> = keskitaso, <span class="lvl-lo">punainen</span> = vähän (alle 500 kcal, alle 25 g).
     Napauta ruokaa nähdäksesi erittelyn.
     <br><br>
     Taustakuva: <a href="https://commons.wikimedia.org/wiki/File:Kuokkala_bridge_night_20181112.jpg" target="_blank" rel="noopener">Kuokkalan silta</a>,
@@ -131,13 +142,20 @@ const LS = {
 };
 const state = {
   data: null, day: null,
-  sort: LS.get("sort", "kcal"),
+  sort: LS.get("sortMode", "score"),
   hideSoups: LS.get("hideSoups", true),
   hidden: new Set(LS.get("hiddenRestaurants", [])),
 };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const isSoup = (m) => /keitto/i.test(m.components[0]?.name || "");
+// Rajat koko annokselle: alle low = punainen, vähintään high = sininen, muuten harmaa
+const LEVELS = { kcal: { low: 500, high: 750 }, protein: { low: 25, high: 40 } };
+const level = (v, { low, high }) => (v >= high ? "lvl-hi" : v < low ? "lvl-lo" : "lvl-mid");
+// "Paras"-järjestys: energia + proteiinin painotus. Yksi gramma proteiinia = 8 kcal arvoinen,
+// mutta yli 60 g ei enää nosta pisteitä. Esim. 800 kcal / 60 g (1280) > 900 kcal / 30 g (1140).
+const PROTEIN_WEIGHT = 8, PROTEIN_CAP = 60;
+const score = (m) => m.kcal + PROTEIN_WEIGHT * Math.min(m.protein, PROTEIN_CAP);
 
 function todayISO(offset = 0) {
   const d = new Date(Date.now() + offset * 864e5);
@@ -180,8 +198,8 @@ function renderList() {
           <div class="meta">${meta}</div>
         </span>
         <span class="nums">
-          <div class="kcal">${m.estimated ? "≈" : ""}${m.kcal}<small> kcal</small></div>
-          <div class="prot">${m.protein} g prot.</div>
+          <div class="kcal ${level(m.kcal, LEVELS.kcal)}">${m.estimated ? "≈" : ""}${m.kcal}<small> kcal</small></div>
+          <div class="prot ${level(m.protein, LEVELS.protein)}">${m.protein} g prot.</div>
           ${m.estimated ? `<div class="est">arvio</div>` : ""}
         </span>
       </button>
@@ -200,7 +218,7 @@ document.addEventListener("click", (e) => {
   if (!t) return;
   if (t.dataset.date) { state.day = t.dataset.date; render(); window.scrollTo({ top: 0 }); }
   else if (t.dataset.sort) {
-    state.sort = t.dataset.sort; LS.set("sort", state.sort);
+    state.sort = t.dataset.sort; LS.set("sortMode", state.sort);
     document.querySelectorAll("[data-sort]").forEach((b) => b.setAttribute("aria-pressed", b === t));
     renderList();
   } else if (t.id === "soups") {
@@ -224,6 +242,7 @@ async function load() {
   try {
     const r = await fetch("menus.json", { cache: "no-cache" });
     state.data = await r.json();
+    state.data.days.forEach((d) => d.meals.forEach((m) => { m.score = score(m); }));
   } catch {
     $("#list").innerHTML = `<li class="empty">Listojen lataus epäonnistui. Tarkista nettiyhteys.</li>`;
     return;
