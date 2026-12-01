@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JKL Lounaat</title>
+<meta name="description" content="Jyväskylän opiskelijaravintoloiden energiapitoisimmat lounaat päivittäin.">
+<meta name="theme-color" content="#e8590c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lounaat">
+<style>
+  :root {
+    --bg: #f6f4f1; --card: #ffffff; --text: #1d1b19; --muted: #6f6a64; --line: #e7e2dc;
+    --accent: #e8590c; --accent-soft: #fff0e6; --good: #2b8a3e; --chip: #ece7e1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #151413; --card: #201e1c; --text: #f1ede8; --muted: #a39d96; --line: #33302c;
+      --accent: #ff8a3d; --accent-soft: #3a2415; --good: #69db7c; --chip: #2c2926;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 0 16px 40px; }
+  header { padding: 18px 0 6px; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  h1 { font-size: 22px; margin: 0; letter-spacing: -0.02em; }
+  .updated { font-size: 12px; color: var(--muted); }
+  .bar { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 8px 0 10px; border-bottom: 1px solid var(--line); }
+  .days { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding-bottom: 8px; }
+  .days::-webkit-scrollbar { display: none; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  .chip {
+    flex: 0 0 auto; border: 0; background: var(--chip); border-radius: 999px; padding: 7px 14px; font-size: 14px; white-space: nowrap;
+  }
+  .chip[aria-pressed="true"] { background: var(--accent); color: #fff; font-weight: 600; }
+  .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .seg { display: inline-flex; background: var(--chip); border-radius: 10px; padding: 3px; }
+  .seg button { border: 0; background: none; padding: 5px 12px; border-radius: 8px; font-size: 14px; }
+  .seg button[aria-pressed="true"] { background: var(--card); font-weight: 600; box-shadow: 0 1px 2px rgba(0,0,0,.12); }
+  .toggle { border: 1px solid var(--line); background: var(--card); border-radius: 10px; padding: 5px 10px; font-size: 14px; }
+  .toggle[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+  .filters { margin-top: 10px; display: none; flex-wrap: wrap; gap: 6px; }
+  .filters.open { display: flex; }
+  .filters .chip { font-size: 13px; padding: 5px 11px; }
+  .filters .chip[aria-pressed="false"] { opacity: .45; text-decoration: line-through; }
+  .list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 10px; }
+  .card { background: var(--card); border-radius: 14px; padding: 12px 14px; border: 1px solid var(--line); }
+  .card.top { border-color: var(--accent); background: linear-gradient(var(--accent-soft), var(--card) 70%); }
+  .head { display: grid; grid-template-columns: 28px 1fr auto; gap: 10px; align-items: start; width: 100%; border: 0; background: none; padding: 0; text-align: left; }
+  .rank { font-weight: 700; color: var(--muted); font-size: 15px; padding-top: 2px; }
+  .top .rank { color: var(--accent); }
+  .name { font-weight: 600; font-size: 16px; }
+  .sides { color: var(--muted); font-size: 14px; }
+  .meta { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .meta b { color: var(--text); font-weight: 600; }
+  .nums { text-align: right; white-space: nowrap; }
+  .kcal { font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .kcal small { font-size: 12px; font-weight: 500; color: var(--muted); }
+  .prot { font-size: 13px; color: var(--good); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .est { font-size: 11px; color: var(--muted); }
+  .detail { display: none; margin-top: 10px; border-top: 1px dashed var(--line); padding-top: 8px; font-size: 13px; }
+  .card.open .detail { display: block; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { text-align: right; padding: 3px 0 3px 8px; }
+  th:first-child, td:first-child { text-align: left; padding-left: 0; }
+  th { font-weight: 500; color: var(--muted); font-size: 12px; }
+  .detail a { color: var(--accent); }
+  .empty, .note { color: var(--muted); font-size: 14px; text-align: center; padding: 20px 8px; }
+  .note { font-size: 12px; text-align: left; padding: 16px 2px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🍽️ JKL Lounaat</h1>
+    <span class="updated" id="updated"></span>
+  </header>
+  <div class="bar">
+    <div class="days" id="days" role="tablist"></div>
+    <div class="row">
+      <div class="seg" role="group" aria-label="Järjestys">
+        <button data-sort="kcal" aria-pressed="true">Energia</button>
+        <button data-sort="protein" aria-pressed="false">Proteiini</button>
+      </div>
+      <button class="toggle" id="soups" aria-pressed="true">Piilota keitot</button>
+      <button class="toggle" id="filterBtn" aria-pressed="false">Ravintolat ▾</button>
+    </div>
+    <div class="filters" id="filters"></div>
+  </div>
+  <ol class="list" id="list"><li class="empty">Ladataan…</li></ol>
+  <p class="note">
+    Luvut ovat koko annoksen arvioita. Semman ja Sodexon (Nova) ruoissa käytetään ravintolan ilmoittamia arvoja / 100 g,
+    Juveneksen (Twist, Curve, Cube) ruoissa ravintoarvot on arvioitu ruokalajin perusteella (merkintä ≈).
+    Annoskoot ovat arvioita (pääruoka n. 220 g lisukkeen kanssa, 320 g ilman, lisuke 150 g, kastike 50 g).
+    Napauta ruokaa nähdäksesi erittelyn.
+  </p>
+</div>
+<script>
+const LS = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
+const state = {
+  data: null, day: null,
+  sort: LS.get("sort", "kcal"),
+  hideSoups: LS.get("hideSoups", true),
+  hidden: new Set(LS.get("hiddenRestaurants", [])),
+};
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const isSoup = (m) => /keitto/i.test(m.components[0]?.name || "");
+
+function todayISO(offset = 0) {
+  const d = new Date(Date.now() + offset * 864e5);
+  return d.toLocaleDateString("sv-SE", { timeZone: "Europe/Helsinki" });
+}
+function dayLabel(day) {
+  if (day.date === todayISO()) return "Tänään";
+  if (day.date === todayISO(1)) return "Huomenna";
+  const [, m, d] = day.date.split("-");
+  return `${day.weekday.slice(0, 2)} ${+d}.${+m}.`;
+}
+
+function renderDays() {
+  $("#days").innerHTML = state.data.days.map((d) =>
+    `<button class="chip" role="tab" data-date="${d.date}" aria-pressed="${d.date === state.day}">${dayLabel(d)}</button>`).join("");
+}
+
+function renderFilters() {
+  const names = [...new Set(state.data.days.flatMap((d) => d.meals.map((m) => m.restaurant)))].sort((a, b) => a.localeCompare(b, "fi"));
+  $("#filters").innerHTML = names.map((n) =>
+    `<button class="chip" data-rest="${esc(n)}" aria-pressed="${!state.hidden.has(n)}">${esc(n)}</button>`).join("");
+}
+
+function renderList() {
+  const day = state.data.days.find((d) => d.date === state.day);
+  let meals = (day?.meals || []).filter((m) => !state.hidden.has(m.restaurant) && !(state.hideSoups && isSoup(m)));
+  meals = [...meals].sort((a, b) => b[state.sort] - a[state.sort]);
+  if (!meals.length) { $("#list").innerHTML = `<li class="empty">Ei lounaita tälle päivälle valituilla suodattimilla.</li>`; return; }
+  $("#list").innerHTML = meals.map((m, i) => {
+    const [main, ...rest] = m.components;
+    const meta = [`<b>${esc(m.restaurant)}</b>`, esc(m.line), m.hours && `klo ${esc(m.hours)}`, m.price && esc(m.price)].filter(Boolean).join(" · ");
+    const rows = m.components.map((c) =>
+      `<tr><td>${esc(c.name)}${c.estimated ? " ≈" : ""}</td><td>${c.grams} g</td><td>${c.kcal100}</td><td>${c.protein100}</td><td>${Math.round(c.kcal100 * c.grams / 100)}</td></tr>`).join("");
+    return `<li class="card${i < 3 ? " top" : ""}">
+      <button class="head" aria-expanded="false">
+        <span class="rank">${i + 1}.</span>
+        <span>
+          <div class="name">${esc(main.name)}</div>
+          ${rest.length ? `<div class="sides">+ ${rest.map((c) => esc(c.name)).join(", ")}</div>` : ""}
+          <div class="meta">${meta}</div>
+        </span>
+        <span class="nums">
+          <div class="kcal">${m.estimated ? "≈" : ""}${m.kcal}<small> kcal</small></div>
+          <div class="prot">${m.protein} g prot.</div>
+          ${m.estimated ? `<div class="est">arvio</div>` : ""}
+        </span>
+      </button>
+      <div class="detail">
+        <table><thead><tr><th>Osa</th><th>Määrä</th><th>kcal/100g</th><th>prot/100g</th><th>kcal</th></tr></thead><tbody>${rows}</tbody></table>
+        <p><a href="${esc(m.url)}" target="_blank" rel="noopener">Ravintolan sivu ↗</a></p>
+      </div>
+    </li>`;
+  }).join("");
+}
+
+function render() { renderDays(); renderList(); }
+
+document.addEventListener("click", (e) => {
+  const t = e.target.closest("button");
+  if (!t) return;
+  if (t.dataset.date) { state.day = t.dataset.date; render(); window.scrollTo({ top: 0 }); }
+  else if (t.dataset.sort) {
+    state.sort = t.dataset.sort; LS.set("sort", state.sort);
+    document.querySelectorAll("[data-sort]").forEach((b) => b.setAttribute("aria-pressed", b === t));
+    renderList();
+  } else if (t.id === "soups") {
+    state.hideSoups = !state.hideSoups; LS.set("hideSoups", state.hideSoups);
+    t.setAttribute("aria-pressed", state.hideSoups); renderList();
+  } else if (t.id === "filterBtn") {
+    const open = $("#filters").classList.toggle("open"); t.setAttribute("aria-pressed", open);
+  } else if (t.dataset.rest) {
+    const n = t.dataset.rest;
+    state.hidden.has(n) ? state.hidden.delete(n) : state.hidden.add(n);
+    LS.set("hiddenRestaurants", [...state.hidden]);
+    t.setAttribute("aria-pressed", !state.hidden.has(n)); renderList();
+  } else if (t.classList.contains("head")) {
+    const card = t.closest(".card"); const open = card.classList.toggle("open"); t.setAttribute("aria-expanded", open);
+  }
+});
+
+async function load() {
+  document.querySelectorAll("[data-sort]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.sort === state.sort));
+  $("#soups").setAttribute("aria-pressed", state.hideSoups);
+  try {
+    const r = await fetch("menus.json", { cache: "no-cache" });
+    state.data = await r.json();
+  } catch {
+    $("#list").innerHTML = `<li class="empty">Listojen lataus epäonnistui. Tarkista nettiyhteys.</li>`;
+    return;
+  }
+  const g = new Date(state.data.generated);
+  $("#updated").textContent = "päivitetty " + g.toLocaleString("fi-FI", { timeZone: "Europe/Helsinki", day: "numeric", month: "numeric", hour: "2-digit", minute: "2-digit" });
+  const dates = state.data.days.map((d) => d.date);
+  const hour = +new Date().toLocaleString("en-GB", { timeZone: "Europe/Helsinki", hour: "2-digit", hour12: false });
+  // iltapäivällä näytetään oletuksena jo huomisen lista
+  const prefer = hour >= 15 ? [todayISO(1), todayISO()] : [todayISO(), todayISO(1)];
+  state.day = prefer.find((d) => dates.includes(d)) || dates.find((d) => d >= todayISO()) || dates[0];
+  renderFilters();
+  render();
+}
+load();
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+</script>
+</body>
+</html>

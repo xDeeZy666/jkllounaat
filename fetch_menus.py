@@ -1,0 +1,362 @@
+"""Hakee Jyväskylän opiskelijaravintoloiden lounaslistat ja arvioi annosten energian.
+
+Lähteet:
+  - Semma (yliopisto): menu-block-summaries + reseptikohtaiset ravintoarvot
+  - Juvenes (JAMK): Jamix-rajapinta, annoskoot mutta ei ravintoarvoja -> arvio
+  - Sodexo (Nova): päiväkohtainen JSON, ravintoarvot resepteittäin
+
+Tulos kirjoitetaan tiedostoon site/menus.json. Ei ulkoisia riippuvuuksia.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+import time
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+try:
+    from zoneinfo import ZoneInfo
+
+    TZ = ZoneInfo("Europe/Helsinki")
+except Exception:  # Windows ilman tzdataa
+    TZ = timezone(timedelta(hours=2))
+
+DAYS_AHEAD = 6
+OUT = Path(__file__).parent / "site" / "menus.json"
+UA = {"User-Agent": "jkl-lounas/1.0 (opiskelijan lounashaku)"}
+
+SEMMA_BLOCK = 14204
+SEMMA_SKIP = {"Normaalikoulu", "Kvarkki"}  # koulu- ja henkilöstöravintola
+JAMIX_CUSTOMER = 93077
+JAMIX_KITCHENS = [60, 61]  # 60 = Twist + Curve, 61 = Cube
+SODEXO = [("Nova", 3255987, "https://www.sodexo.fi/ravintolat/ravintola-nova")]
+
+WEEKDAYS = ["Maanantai", "Tiistai", "Keskiviikko", "Torstai", "Perjantai", "Lauantai", "Sunnuntai"]
+SKIP_LINE = re.compile(r"jälki|aamiai|aamupala|brekkie|puurobaari", re.I)
+SKIP_MEAL = re.compile(r"puuro", re.I)
+
+
+# ---------------------------------------------------------------- HTTP
+
+def get_json(url: str, retries: int = 2):
+    for attempt in range(retries + 1):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except Exception as e:  # noqa: BLE001
+            if attempt == retries:
+                print(f"  VIRHE {url}: {e}", file=sys.stderr)
+                return None
+            time.sleep(1.5)
+
+
+# ---------------------------------------------------------------- arviot
+
+# (regex, kcal/100 g, proteiini/100 g) – ensimmäinen osuma voittaa
+HEURISTICS = [
+    (r"keitto", 60, 3),
+    (r"pyttipannu", 150, 7),
+    (r"patonki|pita|bagel|toast|wrap|tortilla|sämpylä", 250, 11),
+    (r"ranskalai|lohkoperun", 230, 3),
+    (r"hampurilai|burger|brg\b", 250, 12),
+    (r"pizza|pinsa", 230, 10),
+    (r"kiovan", 260, 14),
+    (r"nugget", 250, 13),
+    (r"lasagne", 150, 8),
+    (r"kiusaus|laatikko|paistos|vuoka", 140, 6),
+    (r"stroganoff|pata\b|pataa|muhennos", 130, 9),
+    (r"kebab", 200, 12),
+    (r"makkara|nakk|chorizo", 230, 9),
+    (r"koipi|reisi", 150, 15),  # luullinen paino
+    (r"pasta|makaroni|spagetti|nuudel", 160, 6),
+    (r"tofu|seitan|härkis|papu|linssi|kikherne|falafel|kasvis|vege", 120, 6),
+    (r"lohi|kirjolohi|muikku", 190, 18),
+    (r"kala|seiti|turska|ahven|kampela", 150, 14),
+    (r"broiler|kana|kalkkun|koipi", 170, 18),
+    (r"jauheliha|liha|possu|porsa|nauta|härkä|lammas|pihvi", 180, 15),
+    (r"ohukai|lettu|pannukak", 180, 6),
+    (r"majoneesi|aioli|dippi|bearnaise", 350, 1),
+    (r"kermaviili|jogurtti|smetana|tsatsiki|gurtti", 120, 3),
+    (r"kastike", 110, 3),
+    (r"muusi|sose", 90, 2),
+    (r"paahd\w* \w*perun|lohko", 130, 2),
+    (r"perun", 80, 2),
+    (r"riisi", 130, 3),
+]
+
+SIDE = re.compile(r"perun|muusi|sose|riisi|nuudel|ranskalai|bulgur|couscous|ohra", re.I)
+SAUCE = re.compile(r"kastik|majoneesi|aioli|dippi|kermaviili|jogurtti|smetana|tsatsiki|gurtti|raita|bearnaise|relish|voi\b", re.I)
+SMALL = re.compile(r"hillo|puoluk|survos|ketsupp|sipulia|sinappi|chutney|pesto", re.I)
+EXCLUDE = re.compile(r"kasvislisäke|salaattipöytä|salaatti$|leipä|valinnaista proteiin|saatavilla|kysyttäessä", re.I)
+SOUP = re.compile(r"keitto", re.I)
+TOPPING = re.compile(r"raejuusto|kananmuna|kananmunaa", re.I)
+
+
+def heuristic(name: str):
+    n = name.lower()
+    for pat, kcal, prot in HEURISTICS:
+        if re.search(pat, n):
+            return kcal, prot
+    return 150, 7
+
+
+def default_grams(name: str, is_main: bool, has_side: bool) -> int:
+    if is_main:
+        if SOUP.search(name):
+            return 350
+        return 220 if has_side else 320
+    if TOPPING.search(name):
+        return 50
+    if SMALL.search(name):
+        return 25
+    if SAUCE.search(name):
+        return 50
+    if SIDE.search(name):
+        return 150
+    return 100
+
+
+def build_meal(components_raw):
+    """components_raw: [(name, kcal100|None, protein100|None, grams|None)]"""
+    comps = [c for c in components_raw if c[0] and not EXCLUDE.search(c[0])]
+    if not comps:
+        return None
+    has_side = any(SIDE.search(c[0]) for c in comps[1:])
+    out, kcal_sum, prot_sum, estimated = [], 0.0, 0.0, False
+    for i, (name, kcal100, prot100, grams) in enumerate(comps):
+        est = False
+        if kcal100 is None:
+            kcal100, prot100 = heuristic(name)
+            est = True
+        if prot100 is None:
+            prot100 = heuristic(name)[1]
+        g = grams if grams else default_grams(name, i == 0, has_side)
+        kcal_sum += kcal100 * g / 100
+        prot_sum += prot100 * g / 100
+        estimated |= est
+        out.append({"name": name, "grams": g, "kcal100": round(kcal100), "protein100": round(prot100, 1), "estimated": est})
+    return {"components": out, "kcal": round(kcal_sum), "protein": round(prot_sum), "estimated": estimated}
+
+
+# ---------------------------------------------------------------- Semma
+
+_recipe_cache: dict[int, dict | None] = {}
+
+
+def semma_recipe(rid: int):
+    if rid in _recipe_cache:
+        return _recipe_cache[rid]
+    j = get_json(f"https://www.semma.fi/menuapi/recipes/{rid}?language=fi")
+    vals = {}
+    if j:
+        for v in j.get("nutritionalValues") or []:
+            vals[v.get("name")] = v.get("amount")
+    _recipe_cache[rid] = vals or None
+    return _recipe_cache[rid]
+
+
+def fetch_semma(d: date):
+    data = get_json(
+        f"https://www.semma.fi/menuapi/menu-block-summaries?blockId={SEMMA_BLOCK}&language=fi&date={d.isoformat()}T10:00:00.000Z"
+    )
+    if not data:
+        return []
+    # haetaan kaikki reseptit rinnakkain
+    rids = {
+        m["recipeId"]
+        for r in data
+        for p in ((r.get("dayMenu") or {}).get("menuPackages") or [])
+        for m in p.get("meals") or []
+        if m.get("recipeId")
+    }
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        list(ex.map(semma_recipe, rids - set(_recipe_cache)))
+
+    meals = []
+    for r in data:
+        rest = r.get("restaurant") or {}
+        name = (rest.get("name") or "").replace("Ravintola ", "").replace("Kahvila ", "").replace("Henkilöstöravintola ", "")
+        if name in SEMMA_SKIP:
+            continue
+        dm = r.get("dayMenu") or {}
+        if not dm.get("date", "").startswith(d.isoformat()):
+            continue
+        for p in dm.get("menuPackages") or []:
+            line = (p.get("name") or "").strip()
+            if SKIP_LINE.search(line) or not p.get("meals"):
+                continue
+            raw = []
+            for m in p["meals"]:
+                nv = semma_recipe(m["recipeId"]) if m.get("recipeId") else None
+                raw.append((m["name"].strip(), (nv or {}).get("EnergyKcal"), (nv or {}).get("Protein"), None))
+            if SKIP_MEAL.search(raw[0][0]):
+                continue
+            meal = build_meal(raw)
+            if not meal:
+                continue
+            meal.update(
+                restaurant=name,
+                operator="Semma",
+                campus=r.get("locationName") or "",
+                line=line,
+                hours=rest.get("lunchHours") or "",
+                price="",
+                url="https://www.semma.fi" + (rest.get("url") or "/"),
+            )
+            meals.append(meal)
+    # sama linja voi toistua (esim. Rentukka listaa saman ruoan kahdesti)
+    seen, uniq = set(), []
+    for m in meals:
+        key = (m["restaurant"], tuple(c["name"] for c in m["components"]))
+        if key not in seen:
+            seen.add(key)
+            uniq.append(m)
+    return uniq
+
+
+# ---------------------------------------------------------------- Juvenes / Jamix
+
+JAMIX_NAMES = {"Ravintola Twist": "Twist", "Cafe Curve": "Curve", "Ravintola Cube": "Cube", "My choice": "Cube"}
+JAMIX_URL = {"Twist": "https://juvenes.fi/twist/", "Curve": "https://juvenes.fi/twist/", "Cube": "https://juvenes.fi/cube/"}
+
+
+def fetch_jamix(d: date):
+    ds = d.strftime("%Y%m%d")
+    meals = []
+    for k in JAMIX_KITCHENS:
+        data = get_json(
+            f"https://fi.jamix.cloud/apps/menuservice/rest/haku/menu/{JAMIX_CUSTOMER}/{k}?lang=fi&date={ds}&date2={ds}"
+        )
+        for kitchen in data or []:
+            for mt in kitchen.get("menuTypes") or []:
+                rname = JAMIX_NAMES.get(mt.get("menuTypeName"))
+                if not rname:
+                    continue
+                for menu in mt.get("menus") or []:
+                    for day in menu.get("days") or []:
+                        if str(day.get("date")) != ds:
+                            continue
+                        for opt in day.get("mealoptions") or []:
+                            line = (opt.get("name") or "").strip()
+                            if SKIP_LINE.search(line):
+                                continue
+                            raw = [
+                                ((i.get("name") or "").strip(), None, None, i.get("portionSize") or None)
+                                for i in opt.get("menuItems") or []
+                            ]
+                            if not raw or SKIP_MEAL.search(raw[0][0]):
+                                continue
+                            meal = build_meal(raw)
+                            if not meal:
+                                continue
+                            meal.update(
+                                restaurant=rname,
+                                operator="Juvenes",
+                                campus="JAMK",
+                                line=line.title() if line.isupper() else line,
+                                hours="",
+                                price="",
+                                url=JAMIX_URL[rname],
+                            )
+                            meals.append(meal)
+    return meals
+
+
+# ---------------------------------------------------------------- Sodexo
+
+def _sodexo_nutrients(s: str | None):
+    if not s:
+        return None, None
+    kj = re.search(r"Energia kj[^:]*:\s*([\d.]+)", s)
+    kcal = re.search(r"Energia kcal[^:]*:\s*([\d.]+)", s)
+    prot = re.search(r"Proteiini[^:]*:\s*([\d.]+)", s)
+    e = float(kcal.group(1)) if kcal else (float(kj.group(1)) / 4.184 if kj else None)
+    return e, (float(prot.group(1)) if prot else None)
+
+
+def _stem(w: str) -> str:
+    return re.sub(r"[^a-zåäö]", "", w.lower())[:6]
+
+
+def fetch_sodexo(d: date):
+    meals = []
+    for name, rid, url in SODEXO:
+        data = get_json(f"https://www.sodexo.fi/ruokalistat/output/daily_json/{rid}/{d.isoformat()}")
+        if not data:
+            continue
+        for c in (data.get("courses") or {}).values():
+            line = (c.get("category") or "").strip()
+            title = (c.get("title_fi") or "").strip()
+            if SKIP_LINE.search(line) or SKIP_MEAL.search(title):
+                continue
+            recipes = [v for v in (c.get("recipes") or {}).values() if isinstance(v, dict) and (v.get("name") or "").strip()]
+            title_stems = {_stem(w) for w in re.split(r"[\s/,\-]+", title) if len(w) > 3}
+            is_extra = lambda nm: bool(SIDE.search(nm) or SAUCE.search(nm) or SMALL.search(nm) or TOPPING.search(nm))
+            raw = []
+            if recipes:
+                main, extras = None, []
+                for r in recipes:
+                    nm = r["name"].strip()
+                    e, p = _sodexo_nutrients(r.get("nutrients"))
+                    if is_extra(nm):
+                        extras.append((nm, e, p, None))
+                    elif main is None:
+                        main = (nm, e, p, None)
+                    elif "/" not in title and any(_stem(w) in title_stems for w in nm.split() if len(w) > 3):
+                        # toinen otsikossa mainittu osa (ei vaihtoehtoinen pääruoka eikä alaresepti)
+                        extras.append((nm, e, p, 80))
+                raw = ([main] if main else []) + extras
+            if not raw or (raw and is_extra(raw[0][0]) and not recipes):
+                pieces = [p.strip() for p in re.split(r"\n|,| ja ", title) if p.strip()]
+                raw = [(p, None, None, None) for p in pieces]
+            meal = build_meal(raw)
+            if not meal:
+                continue
+            meal.update(
+                restaurant=name,
+                operator="Sodexo",
+                campus="Sairaala Nova",
+                line=line,
+                hours="",
+                price=(c.get("price") or "").strip(),
+                title=title.replace("\n", ", "),
+                url=url,
+            )
+            meals.append(meal)
+    return meals
+
+
+# ---------------------------------------------------------------- main
+
+def main():
+    today = datetime.now(TZ).date()
+    days = []
+    for i in range(DAYS_AHEAD + 1):
+        d = today + timedelta(days=i)
+        print(f"{d} ...", file=sys.stderr)
+        meals = fetch_semma(d) + fetch_jamix(d) + fetch_sodexo(d)
+        if not meals:
+            continue
+        meals.sort(key=lambda m: m["kcal"], reverse=True)
+        days.append({"date": d.isoformat(), "weekday": WEEKDAYS[d.weekday()], "meals": meals})
+        print(f"  {len(meals)} ateriaa", file=sys.stderr)
+
+    if not days:
+        print("Yhtään listaa ei saatu – jätetään vanha tiedosto ennalleen.", file=sys.stderr)
+        sys.exit(1)
+
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(
+        json.dumps({"generated": datetime.now(TZ).isoformat(timespec="minutes"), "days": days}, ensure_ascii=False, indent=1),
+        encoding="utf-8",
+    )
+    print(f"Kirjoitettu {OUT}", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()
