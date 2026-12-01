@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T12:09+02:00",
+ "generated": "2026-12-01T12:17+02:00",
  "days": [
   {
    "date": "2026-12-01",
@@ -4704,28 +4704,6 @@
      "hours": "",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/"
-    },
-    {
-     "components": [
-      {
-       "name": "Uunifetapastaa",
-       "grams": 320,
-       "kcal100": 167,
-       "protein100": 7.0,
-       "estimated": false
-      }
-     ],
-     "kcal": 535,
-     "protein": 22,
-     "estimated": false,
-     "restaurant": "Nova",
-     "operator": "Sodexo",
-     "campus": "Sairaala Nova",
-     "line": "Vegaanin lounas",
-     "hours": "",
-     "price": "10,90 € / 3,10 €",
-     "title": "Uunifetapastaa",
-     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova"
     },
     {
      "components": [
