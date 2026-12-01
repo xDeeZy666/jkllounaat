@@ -27,6 +27,7 @@ except Exception:  # Windows ilman tzdataa
     TZ = timezone(timedelta(hours=2))
 
 DAYS_AHEAD = 6
+MAX_PRICE = 5.90  # kalliimmat (esim. ilman opiskelijahintaa olevat) annokset jätetään pois
 OUT = Path(__file__).parent / "site" / "menus.json"
 UA = {"User-Agent": "jkl-lounas/1.0 (opiskelijan lounashaku)"}
 
@@ -222,7 +223,7 @@ def fetch_semma(d: date):
 # ---------------------------------------------------------------- Juvenes / Jamix
 
 JAMIX_NAMES = {"Ravintola Twist": "Twist", "Cafe Curve": "Curve", "Ravintola Cube": "Cube", "My choice": "Cube"}
-JAMIX_URL = {"Twist": "https://juvenes.fi/twist/", "Curve": "https://juvenes.fi/twist/", "Cube": "https://juvenes.fi/cube/"}
+JAMIX_URL = {"Twist": "https://juvenes.fi/twist/", "Curve": "https://juvenes.fi/curve/", "Cube": "https://juvenes.fi/cube/"}
 
 
 def fetch_jamix(d: date):
@@ -294,6 +295,12 @@ def fetch_sodexo(d: date):
             title = (c.get("title_fi") or "").strip()
             if SKIP_LINE.search(line) or SKIP_MEAL.search(title):
                 continue
+            # Hinta muotoa "10,90 € / 3,10 €" (normaali / opiskelija) tai pelkkä "10,90 €".
+            # Halvin hinta on opiskelijan hinta; jos sekin ylittää rajan, annos jätetään pois.
+            prices = [float(p.replace(",", ".")) for p in re.findall(r"\d+,\d{2}", c.get("price") or "")]
+            student_price = min(prices) if prices else None
+            if student_price is not None and student_price > MAX_PRICE:
+                continue
             recipes = [v for v in (c.get("recipes") or {}).values() if isinstance(v, dict) and (v.get("name") or "").strip()]
             title_stems = {_stem(w) for w in re.split(r"[\s/,\-]+", title) if len(w) > 3}
             is_extra = lambda nm: bool(SIDE.search(nm) or SAUCE.search(nm) or SMALL.search(nm) or TOPPING.search(nm))
@@ -323,7 +330,7 @@ def fetch_sodexo(d: date):
                 campus="Sairaala Nova",
                 line=line,
                 hours="",
-                price=(c.get("price") or "").strip(),
+                price=f"{student_price:.2f} €".replace(".", ",") if student_price is not None else "",
                 title=title.replace("\n", ", "),
                 url=url,
             )
