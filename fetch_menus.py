@@ -122,14 +122,23 @@ def default_grams(name: str, is_main: bool, has_side: bool) -> int:
     return 100
 
 
+EXTRA_KEYS = ("fat", "carbs", "salt")  # rasva, hiilihydraatit, suola (g / 100 g)
+
+
 def build_meal(components_raw):
-    """components_raw: [(name, kcal100|None, protein100|None, grams|None)]"""
-    comps = [c for c in components_raw if c[0] and not EXCLUDE.search(c[0])]
+    """components_raw: [(name, kcal100|None, protein100|None, grams|None[, extra])]
+
+    extra = {"fat": .., "carbs": .., "salt": ..} g / 100 g, jos ravintola ilmoittaa ne.
+    Rasvalle, hiilihydraateille ja suolalle ei tehdä arvioita: puuttuva arvo jää tyhjäksi.
+    """
+    comps = [tuple(c) + (None,) * (5 - len(c)) for c in components_raw if c[0] and not EXCLUDE.search(c[0])]
     if not comps:
         return None
     has_side = any(SIDE.search(c[0]) for c in comps[1:])
     out, kcal_sum, prot_sum, estimated = [], 0.0, 0.0, False
-    for i, (name, kcal100, prot100, grams) in enumerate(comps):
+    extra_sum = {k: 0.0 for k in EXTRA_KEYS}
+    extra_missing = {k: False for k in EXTRA_KEYS}
+    for i, (name, kcal100, prot100, grams, extra) in enumerate(comps):
         est = False
         if kcal100 is None:
             kcal100, prot100 = heuristic(name)
@@ -140,8 +149,22 @@ def build_meal(components_raw):
         kcal_sum += kcal100 * g / 100
         prot_sum += prot100 * g / 100
         estimated |= est
-        out.append({"name": name, "grams": g, "kcal100": round(kcal100), "protein100": round(prot100, 1), "estimated": est})
-    return {"components": out, "kcal": round(kcal_sum), "protein": round(prot_sum), "estimated": estimated}
+        comp = {"name": name, "grams": g, "kcal100": round(kcal100), "protein100": round(prot100, 1), "estimated": est}
+        for k in EXTRA_KEYS:
+            v = (extra or {}).get(k) if not est else None
+            comp[k + "100"] = round(v, 2) if v is not None else None
+            if v is None:
+                extra_missing[k] = True
+            else:
+                extra_sum[k] += v * g / 100
+        out.append(comp)
+    meal = {"components": out, "kcal": round(kcal_sum), "protein": round(prot_sum), "estimated": estimated}
+    for k in EXTRA_KEYS:
+        # summa vain jos ainakin yhdellä osalla on arvo; "partial" kertoo että osa puuttuu
+        has_any = any(c[k + "100"] is not None for c in out)
+        meal[k] = round(extra_sum[k], 1) if has_any else None
+        meal[k + "Partial"] = has_any and extra_missing[k]
+    return meal
 
 
 # ---------------------------------------------------------------- Semma
@@ -194,7 +217,9 @@ def fetch_semma(d: date):
             raw = []
             for m in p["meals"]:
                 nv = semma_recipe(m["recipeId"]) if m.get("recipeId") else None
-                raw.append((m["name"].strip(), (nv or {}).get("EnergyKcal"), (nv or {}).get("Protein"), None))
+                nv = nv or {}
+                extra = {"fat": nv.get("Fat"), "carbs": nv.get("Carbohydrates"), "salt": nv.get("Salt")}
+                raw.append((m["name"].strip(), nv.get("EnergyKcal"), nv.get("Protein"), None, extra))
             if SKIP_MEAL.search(raw[0][0]):
                 continue
             meal = build_meal(raw)
@@ -271,13 +296,23 @@ def fetch_jamix(d: date):
 # ---------------------------------------------------------------- Sodexo
 
 def _sodexo_nutrients(s: str | None):
+    """Muoto: "Energia kj/Energia kj: 181.46 kj | Rasva/Rasva: 1.80 rasva | Rasva, tyydyttyneet/...: 0.80 | ..."."""
     if not s:
-        return None, None
-    kj = re.search(r"Energia kj[^:]*:\s*([\d.]+)", s)
-    kcal = re.search(r"Energia kcal[^:]*:\s*([\d.]+)", s)
-    prot = re.search(r"Proteiini[^:]*:\s*([\d.]+)", s)
-    e = float(kcal.group(1)) if kcal else (float(kj.group(1)) / 4.184 if kj else None)
-    return e, (float(prot.group(1)) if prot else None)
+        return None, None, None
+
+    def num(pattern):
+        m = re.search(pattern, s)
+        return float(m.group(1)) if m else None
+
+    kj = num(r"Energia kj[^:]*:\s*([\d.]+)")
+    kcal = num(r"Energia kcal[^:]*:\s*([\d.]+)")
+    e = kcal if kcal is not None else (kj / 4.184 if kj is not None else None)
+    extra = {
+        "fat": num(r"(?:^|\|)\s*Rasva/[^:]*:\s*([\d.]+)"),  # ei "Rasva, tyydyttyneet"
+        "carbs": num(r"Hiilihydraatit/[^:]*:\s*([\d.]+)"),
+        "salt": num(r"Suola/[^:]*:\s*([\d.]+)"),
+    }
+    return e, num(r"Proteiini[^:]*:\s*([\d.]+)"), extra
 
 
 def _stem(w: str) -> str:
@@ -309,14 +344,14 @@ def fetch_sodexo(d: date):
                 main, extras = None, []
                 for r in recipes:
                     nm = r["name"].strip()
-                    e, p = _sodexo_nutrients(r.get("nutrients"))
+                    e, p, ex = _sodexo_nutrients(r.get("nutrients"))
                     if is_extra(nm):
-                        extras.append((nm, e, p, None))
+                        extras.append((nm, e, p, None, ex))
                     elif main is None:
-                        main = (nm, e, p, None)
+                        main = (nm, e, p, None, ex)
                     elif "/" not in title and any(_stem(w) in title_stems for w in nm.split() if len(w) > 3):
                         # toinen otsikossa mainittu osa (ei vaihtoehtoinen pääruoka eikä alaresepti)
-                        extras.append((nm, e, p, 80))
+                        extras.append((nm, e, p, 80, ex))
                 raw = ([main] if main else []) + extras
             if not raw or (raw and is_extra(raw[0][0]) and not recipes):
                 pieces = [p.strip() for p in re.split(r"\n|,| ja ", title) if p.strip()]
