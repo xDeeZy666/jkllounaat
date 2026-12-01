@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>JKL Lounaat</title>
 <meta name="description" content="Jyväskylän opiskelijaravintoloiden energiapitoisimmat lounaat päivittäin.">
-<meta name="theme-color" content="#e8590c">
+<meta name="theme-color" content="#1f6feb">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -13,14 +13,22 @@
 <meta name="apple-mobile-web-app-title" content="Lounaat">
 <style>
   :root {
-    --bg: #f6f4f1; --card: #ffffff; --text: #1d1b19; --muted: #6f6a64; --line: #e7e2dc;
-    --accent: #e8590c; --accent-soft: #fff0e6; --good: #2b8a3e; --chip: #ece7e1;
+    --bg: #f2f6fc; --card: rgba(255,255,255,.9); --text: #141a24; --muted: #5a6475; --line: rgba(0,0,0,.09);
+    --accent: #1f6feb; --accent-soft: rgba(228,239,255,.94); --good: #2b8a3e; --chip: rgba(226,233,245,.92);
+    --veil: rgba(242,246,252,.80); --bar: rgba(242,246,252,.84);
+    --photo: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Kuokkala_bridge_night_20181112.jpg/1280px-Kuokkala_bridge_night_20181112.jpg");
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --bg: #151413; --card: #201e1c; --text: #f1ede8; --muted: #a39d96; --line: #33302c;
-      --accent: #ff8a3d; --accent-soft: #3a2415; --good: #69db7c; --chip: #2c2926;
+      --bg: #151413; --card: rgba(32,30,28,.86); --text: #f1ede8; --muted: #b0aaa3; --line: rgba(255,255,255,.08);
+      --accent: #4f9bff; --accent-soft: rgba(18,38,72,.88); --good: #69db7c; --chip: rgba(44,41,38,.88);
+      --veil: rgba(16,15,14,.55); --bar: rgba(16,15,14,.72);
     }
+  }
+  /* Taustakuva: kiinteä kerros, toimii myös iPhonessa (background-attachment: fixed ei toimi) */
+  body::before {
+    content: ""; position: fixed; inset: 0; z-index: -1;
+    background: linear-gradient(var(--veil), var(--veil)), var(--photo) 35% 60% / cover no-repeat, var(--bg);
   }
   * { box-sizing: border-box; }
   body {
@@ -32,7 +40,11 @@
   header { padding: 18px 0 6px; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
   h1 { font-size: 22px; margin: 0; letter-spacing: -0.02em; }
   .updated { font-size: 12px; color: var(--muted); }
-  .bar { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 8px 0 10px; border-bottom: 1px solid var(--line); }
+  .bar {
+    position: sticky; top: 0; z-index: 5; padding: 8px 16px 10px; margin: 0 -16px; border-bottom: 1px solid var(--line);
+    background: var(--bar); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+  }
+  header h1, .updated { text-shadow: 0 1px 6px var(--bg); }
   .days { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding-bottom: 8px; }
   .days::-webkit-scrollbar { display: none; }
   button { font: inherit; color: inherit; cursor: pointer; }
@@ -51,7 +63,10 @@
   .filters .chip { font-size: 13px; padding: 5px 11px; }
   .filters .chip[aria-pressed="false"] { opacity: .45; text-decoration: line-through; }
   .list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 10px; }
-  .card { background: var(--card); border-radius: 14px; padding: 12px 14px; border: 1px solid var(--line); }
+  .card {
+    background: var(--card); border-radius: 14px; padding: 12px 14px; border: 1px solid var(--line);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  }
   .card.top { border-color: var(--accent); background: linear-gradient(var(--accent-soft), var(--card) 70%); }
   .head { display: grid; grid-template-columns: 28px 1fr auto; gap: 10px; align-items: start; width: 100%; border: 0; background: none; padding: 0; text-align: left; }
   .rank { font-weight: 700; color: var(--muted); font-size: 15px; padding-top: 2px; }
@@ -73,7 +88,8 @@
   th { font-weight: 500; color: var(--muted); font-size: 12px; }
   .detail a { color: var(--accent); }
   .empty, .note { color: var(--muted); font-size: 14px; text-align: center; padding: 20px 8px; }
-  .note { font-size: 12px; text-align: left; padding: 16px 2px 0; }
+  .note { font-size: 12px; text-align: left; padding: 12px 14px; margin-top: 16px; background: var(--card); border-radius: 14px; }
+  .note a { color: inherit; }
 </style>
 </head>
 <body>
@@ -100,6 +116,9 @@
     Juveneksen (Twist, Curve, Cube) ruoissa ravintoarvot on arvioitu ruokalajin perusteella (merkintä ≈).
     Annoskoot ovat arvioita (pääruoka n. 220 g lisukkeen kanssa, 320 g ilman, lisuke 150 g, kastike 50 g).
     Napauta ruokaa nähdäksesi erittelyn.
+    <br><br>
+    Taustakuva: <a href="https://commons.wikimedia.org/wiki/File:Kuokkala_bridge_night_20181112.jpg" target="_blank" rel="noopener">Kuokkalan silta</a>,
+    Santeri Viinamäki, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.
   </p>
 </div>
 <script>

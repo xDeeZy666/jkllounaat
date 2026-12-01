@@ -1,0 +1,56 @@
+name: Päivitä lounaslistat
+
+on:
+  schedule:
+    - cron: "15 3 * * *"     # joka aamu (klo 5.15 talviaikaan, 6.15 kesäaikaan)
+    - cron: "30 8 * * 1-5"   # arkisin uudelleen aamupäivällä, jos listoja on muutettu
+  workflow_dispatch:          # käsin ajo Actions-välilehdeltä
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Hae ruokalistat
+        run: python fetch_menus.py || echo "::warning::Haku epäonnistui, käytetään edellistä dataa"
+
+      - name: Tallenna data repoon
+        # Päivittäinen commit pitää myös ajastuksen käynnissä (GitHub pysäyttää ajastukset 60 päivän hiljaisuuden jälkeen).
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/menus.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Päivitä lounaslistat"
+            # haetaan välissä tulleet muutokset (esim. uudelleenajo vanhasta versiosta), uusin data voittaa
+            git pull --rebase -X theirs origin main && git push origin HEAD:main \
+              || echo "::warning::Datan tallennus repoon epäonnistui, sivu julkaistaan silti"
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

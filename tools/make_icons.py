@@ -1,13 +1,13 @@
-"""Piirtää sovelluksen ikonit (lautanen oranssilla pohjalla) ilman ulkoisia kirjastoja."""
+"""Piirtää sovelluksen ikonit (lautanen sinisellä pohjalla) ilman ulkoisia kirjastoja."""
 
 import struct
 import zlib
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent / "site"
-BG = (232, 89, 12)
+BG = (31, 111, 235)
 WHITE = (255, 255, 255)
-RIM = (255, 214, 186)
+RIM = (196, 220, 255)
 
 
 def pixel(x: float, y: float, s: int):
@@ -47,9 +47,9 @@ if __name__ == "__main__":
         (SITE / f"icon-{s}.png").write_bytes(png(s))
     (SITE / "icon.svg").write_text(
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">'
-        '<rect width="100" height="100" rx="22" fill="#e8590c"/>'
+        '<rect width="100" height="100" rx="22" fill="#1f6feb"/>'
         '<circle cx="50" cy="50" r="32" fill="#fff"/>'
-        '<circle cx="50" cy="50" r="21" fill="none" stroke="#ffd6ba" stroke-width="2.5"/></svg>\n',
+        '<circle cx="50" cy="50" r="21" fill="none" stroke="#c4dcff" stroke-width="2.5"/></svg>\n',
         encoding="utf-8",
     )
     print("Ikonit tehty.")
