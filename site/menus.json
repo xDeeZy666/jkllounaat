@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T13:06+02:00",
+ "generated": "2026-12-01T13:24+02:00",
  "days": [
   {
    "date": "2026-12-01",
@@ -571,27 +571,6 @@
      "hours": "",
      "price": "",
      "url": "https://juvenes.fi/cube/"
-    },
-    {
-     "components": [
-      {
-       "name": "TexMex Kanalasagnettea",
-       "grams": 320,
-       "kcal100": 150,
-       "protein100": 8,
-       "estimated": true
-      }
-     ],
-     "kcal": 480,
-     "protein": 26,
-     "estimated": true,
-     "restaurant": "Ilokivi",
-     "operator": "Semma",
-     "campus": "Seminaarinmäki",
-     "line": "Lounas",
-     "hours": "10:45–16:00",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/"
     },
     {
      "components": [
