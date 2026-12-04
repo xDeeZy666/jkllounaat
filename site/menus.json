@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T08:53+02:00",
+ "generated": "2026-12-04T19:16+02:00",
  "days": [
   {
    "date": "2026-12-04",
@@ -147,13 +147,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Twist",
+     "restaurant": "Curve",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "Lounas",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/twist/"
+     "url": "https://juvenes.fi/curve/"
     },
     {
      "components": [
@@ -197,13 +197,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Curve",
+     "restaurant": "Twist",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "Lounas",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/curve/"
+     "url": "https://juvenes.fi/twist/"
     },
     {
      "components": [
@@ -367,13 +367,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Twist",
+     "restaurant": "Curve",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "Kasvislounas",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/twist/"
+     "url": "https://juvenes.fi/curve/"
     },
     {
      "components": [
@@ -417,13 +417,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Curve",
+     "restaurant": "Twist",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "Kasvislounas",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/curve/"
+     "url": "https://juvenes.fi/twist/"
     },
     {
      "components": [
@@ -547,13 +547,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Twist",
+     "restaurant": "Curve",
      "operator": "Juvenes",
      "campus": "JAMK",
-     "line": "Street Food",
+     "line": "My Choice",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/twist/"
+     "url": "https://juvenes.fi/curve/"
     },
     {
      "components": [
@@ -587,13 +587,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Curve",
+     "restaurant": "Twist",
      "operator": "Juvenes",
      "campus": "JAMK",
-     "line": "My Choice",
+     "line": "Street Food",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/curve/"
+     "url": "https://juvenes.fi/twist/"
     },
     {
      "components": [
@@ -1020,6 +1020,36 @@
     {
      "components": [
       {
+       "name": "Halloumi-kasvispataa ja lehtipinaattia",
+       "grams": 320,
+       "kcal100": 130,
+       "protein100": 9,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 416,
+     "protein": 29,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Uno",
+     "operator": "Semma",
+     "campus": "Ruusupuisto",
+     "line": "Lounas",
+     "hours": "10:30–14:00",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/ruusupuisto/ravintola-uno/"
+    },
+    {
+     "components": [
+      {
        "name": "Karjalanpaistia",
        "grams": 220,
        "kcal100": 105,
@@ -1180,36 +1210,6 @@
     {
      "components": [
       {
-       "name": "Mifu BBQ-perunavuokaa",
-       "grams": 320,
-       "kcal100": 114,
-       "protein100": 5.2,
-       "estimated": false,
-       "fat100": 4.3,
-       "carbs100": 12.9,
-       "salt100": 0.7
-      }
-     ],
-     "kcal": 365,
-     "protein": 17,
-     "estimated": false,
-     "fat": 13.8,
-     "fatPartial": false,
-     "carbs": 41.3,
-     "carbsPartial": false,
-     "salt": 2.2,
-     "saltPartial": false,
-     "restaurant": "Uno",
-     "operator": "Semma",
-     "campus": "Ruusupuisto",
-     "line": "Lounas",
-     "hours": "10:30–14:00",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/ruusupuisto/ravintola-uno/"
-    },
-    {
-     "components": [
-      {
        "name": "Kasvisbolognesetäytteiset paprikat",
        "grams": 320,
        "kcal100": 83,
@@ -1319,13 +1319,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Twist",
+     "restaurant": "Curve",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "My Soup",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/twist/"
+     "url": "https://juvenes.fi/curve/"
     },
     {
      "components": [
@@ -1349,13 +1349,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Curve",
+     "restaurant": "Twist",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "My Soup",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/curve/"
+     "url": "https://juvenes.fi/twist/"
     },
     {
      "components": [
@@ -1385,7 +1385,7 @@
      "line": "Aspretosta kasviskeitto",
      "hours": "",
      "price": "3,10 €",
-     "title": "Mustajuurisosekeitto",
+     "title": "Myskikurpitsasosekeitto",
      "url": "https://www.sodexo.fi/ravintolat/ravintola-nova"
     },
     {
@@ -1417,36 +1417,6 @@
      "hours": "",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-tilia/"
-    },
-    {
-     "components": [
-      {
-       "name": "Täyteläistä kalakeittoa",
-       "grams": 350,
-       "kcal100": 48,
-       "protein100": 3.2,
-       "estimated": false,
-       "fat100": 1.4,
-       "carbs100": 5.5,
-       "salt100": 0.6
-      }
-     ],
-     "kcal": 168,
-     "protein": 11,
-     "estimated": false,
-     "fat": 4.9,
-     "fatPartial": false,
-     "carbs": 19.2,
-     "carbsPartial": false,
-     "salt": 2.1,
-     "saltPartial": false,
-     "restaurant": "Syke",
-     "operator": "Semma",
-     "campus": "Seminaarinmäki",
-     "line": "Keittolounas",
-     "hours": "11:00–13:30",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/kahvila-syke/"
     }
    ]
   },
@@ -2214,6 +2184,36 @@
     {
      "components": [
       {
+       "name": "Punajuurikroketteja",
+       "grams": 320,
+       "kcal100": 193,
+       "protein100": 5.4,
+       "estimated": false,
+       "fat100": 10.2,
+       "carbs100": 17.3,
+       "salt100": 0.9
+      }
+     ],
+     "kcal": 618,
+     "protein": 17,
+     "estimated": false,
+     "fat": 32.6,
+     "fatPartial": false,
+     "carbs": 55.4,
+     "carbsPartial": false,
+     "salt": 2.9,
+     "saltPartial": false,
+     "restaurant": "Piato",
+     "operator": "Semma",
+     "campus": "Mattilanniemi",
+     "line": "Lounas",
+     "hours": "10:30–16:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/"
+    },
+    {
+     "components": [
+      {
        "name": "Luomutofua kookos-currykastikeessa",
        "grams": 320,
        "kcal100": 120,
@@ -2714,6 +2714,146 @@
     {
      "components": [
       {
+       "name": "Mureaa possua punaviinikastikkeessa",
+       "grams": 320,
+       "kcal100": 128,
+       "protein100": 11.1,
+       "estimated": false,
+       "fat100": 8.1,
+       "carbs100": 2.7,
+       "salt100": 1
+      },
+      {
+       "name": "Paahdettuja juureksia",
+       "grams": 100,
+       "kcal100": 98,
+       "protein100": 1.5,
+       "estimated": false,
+       "fat100": 4.5,
+       "carbs100": 12.8,
+       "salt100": 0.9
+      }
+     ],
+     "kcal": 508,
+     "protein": 37,
+     "estimated": false,
+     "fat": 30.4,
+     "fatPartial": false,
+     "carbs": 21.4,
+     "carbsPartial": false,
+     "salt": 4.1,
+     "saltPartial": false,
+     "restaurant": "Piato",
+     "operator": "Semma",
+     "campus": "Mattilanniemi",
+     "line": "From the table",
+     "hours": "10:30–16:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/"
+    },
+    {
+     "components": [
+      {
+       "name": "Lihapyöryköitä",
+       "grams": 120,
+       "kcal100": 180,
+       "protein100": 15,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Valkosipulikermaviilikastiketta",
+       "grams": 30,
+       "kcal100": 120,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Paahdettuja perunoita",
+       "grams": 175,
+       "kcal100": 130,
+       "protein100": 2,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 480,
+     "protein": 22,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Curve",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/curve/"
+    },
+    {
+     "components": [
+      {
+       "name": "Lihapyöryköitä",
+       "grams": 120,
+       "kcal100": 180,
+       "protein100": 15,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Valkosipulikermaviilikastiketta",
+       "grams": 30,
+       "kcal100": 120,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Paahdettuja perunoita",
+       "grams": 175,
+       "kcal100": 130,
+       "protein100": 2,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 480,
+     "protein": 22,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Twist",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/twist/"
+    },
+    {
+     "components": [
+      {
        "name": "Juustoista uunikalaa",
        "grams": 220,
        "kcal100": 122,
@@ -2805,102 +2945,32 @@
     {
      "components": [
       {
-       "name": "Kalakepukoita",
-       "grams": 120,
-       "kcal100": 150,
-       "protein100": 14,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Sitruuna-kermaviilikastiketta",
-       "grams": 35,
-       "kcal100": 120,
-       "protein100": 3,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Persiljaperunoita",
-       "grams": 175,
-       "kcal100": 80,
-       "protein100": 2,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
+       "name": "Aasialaista broileripataa ja tuoretta korianteria",
+       "grams": 320,
+       "kcal100": 102,
+       "protein100": 6.5,
+       "estimated": false,
+       "fat100": 5.4,
+       "carbs100": 6.2,
+       "salt100": 0.9
       }
      ],
-     "kcal": 362,
+     "kcal": 326,
      "protein": 21,
-     "estimated": true,
-     "fat": null,
+     "estimated": false,
+     "fat": 17.3,
      "fatPartial": false,
-     "carbs": null,
+     "carbs": 19.8,
      "carbsPartial": false,
-     "salt": null,
+     "salt": 2.9,
      "saltPartial": false,
-     "restaurant": "Curve",
-     "operator": "Juvenes",
-     "campus": "JAMK",
+     "restaurant": "Piato",
+     "operator": "Semma",
+     "campus": "Mattilanniemi",
      "line": "Lounas",
-     "hours": "",
+     "hours": "10:30–16:30",
      "price": "",
-     "url": "https://juvenes.fi/curve/"
-    },
-    {
-     "components": [
-      {
-       "name": "Kalakepukoita",
-       "grams": 120,
-       "kcal100": 150,
-       "protein100": 14,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Sitruuna-kermaviilikastiketta",
-       "grams": 35,
-       "kcal100": 120,
-       "protein100": 3,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Persiljaperunoita",
-       "grams": 175,
-       "kcal100": 80,
-       "protein100": 2,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 362,
-     "protein": 21,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Twist",
-     "operator": "Juvenes",
-     "campus": "JAMK",
-     "line": "Lounas",
-     "hours": "",
-     "price": "",
-     "url": "https://juvenes.fi/twist/"
+     "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/"
     },
     {
      "components": [
@@ -2931,6 +3001,36 @@
      "hours": "10:30–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/ruusupuisto/ravintola-uno/"
+    },
+    {
+     "components": [
+      {
+       "name": "Siskonmakkarakeittoa",
+       "grams": 350,
+       "kcal100": 75,
+       "protein100": 4.3,
+       "estimated": false,
+       "fat100": 3.9,
+       "carbs100": 5.7,
+       "salt100": 0.6
+      }
+     ],
+     "kcal": 262,
+     "protein": 15,
+     "estimated": false,
+     "fat": 13.7,
+     "fatPartial": false,
+     "carbs": 19.9,
+     "carbsPartial": false,
+     "salt": 2.1,
+     "saltPartial": false,
+     "restaurant": "Piato",
+     "operator": "Semma",
+     "campus": "Mattilanniemi",
+     "line": "Keitto",
+     "hours": "10:30–16:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/"
     },
     {
      "components": [
@@ -3923,6 +4023,46 @@
     {
      "components": [
       {
+       "name": "Paahdettua broileria mustapippurikastikkeella",
+       "grams": 320,
+       "kcal100": 234,
+       "protein100": 21.9,
+       "estimated": false,
+       "fat100": 15.5,
+       "carbs100": 2.2,
+       "salt100": 1.1
+      },
+      {
+       "name": "Hunajajuureksia",
+       "grams": 100,
+       "kcal100": 111,
+       "protein100": 0.7,
+       "estimated": false,
+       "fat100": 0.2,
+       "carbs100": 26,
+       "salt100": 1
+      }
+     ],
+     "kcal": 860,
+     "protein": 71,
+     "estimated": false,
+     "fat": 49.8,
+     "fatPartial": false,
+     "carbs": 33.0,
+     "carbsPartial": false,
+     "salt": 4.5,
+     "saltPartial": false,
+     "restaurant": "Piato",
+     "operator": "Semma",
+     "campus": "Mattilanniemi",
+     "line": "From the table",
+     "hours": "10:30–16:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/"
+    },
+    {
+     "components": [
+      {
        "name": "Paahdettua kirjolohta",
        "grams": 220,
        "kcal100": 178,
@@ -4183,6 +4323,46 @@
     {
      "components": [
       {
+       "name": "Rapeaa seitifilettä",
+       "grams": 220,
+       "kcal100": 207,
+       "protein100": 15.1,
+       "estimated": false,
+       "fat100": 8.9,
+       "carbs100": 16.2,
+       "salt100": 0.7
+      },
+      {
+       "name": "Perunamuusia",
+       "grams": 150,
+       "kcal100": 85,
+       "protein100": 1.6,
+       "estimated": false,
+       "fat100": 1.9,
+       "carbs100": 15.1,
+       "salt100": 0.3
+      }
+     ],
+     "kcal": 583,
+     "protein": 36,
+     "estimated": false,
+     "fat": 22.4,
+     "fatPartial": false,
+     "carbs": 58.3,
+     "carbsPartial": false,
+     "salt": 2.0,
+     "saltPartial": false,
+     "restaurant": "Piato",
+     "operator": "Semma",
+     "campus": "Mattilanniemi",
+     "line": "Lounas",
+     "hours": "10:30–16:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/"
+    },
+    {
+     "components": [
+      {
        "name": "Savupalvi-meetvurstipastaa",
        "grams": 320,
        "kcal100": 163,
@@ -4430,6 +4610,36 @@
      "price": "3,10 €",
      "title": "Provencen kasvispata ja linssi-täysjyväriisi",
      "url": "https://www.sodexo.fi/ravintolat/ravintola-nova"
+    },
+    {
+     "components": [
+      {
+       "name": "Mifua Sweet & Sour",
+       "grams": 320,
+       "kcal100": 105,
+       "protein100": 5.4,
+       "estimated": false,
+       "fat100": 2.4,
+       "carbs100": 15,
+       "salt100": 0.5
+      }
+     ],
+     "kcal": 336,
+     "protein": 17,
+     "estimated": false,
+     "fat": 7.7,
+     "fatPartial": false,
+     "carbs": 48.0,
+     "carbsPartial": false,
+     "salt": 1.6,
+     "saltPartial": false,
+     "restaurant": "Piato",
+     "operator": "Semma",
+     "campus": "Mattilanniemi",
+     "line": "Lounas",
+     "hours": "10:30–16:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/"
     },
     {
      "components": [
@@ -4841,46 +5051,6 @@
     {
      "components": [
       {
-       "name": "Jauheliha-Chili con carne",
-       "grams": 290,
-       "kcal100": 180,
-       "protein100": 15,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Paprikariisiä",
-       "grams": 175,
-       "kcal100": 130,
-       "protein100": 3,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 750,
-     "protein": 49,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Curve",
-     "operator": "Juvenes",
-     "campus": "JAMK",
-     "line": "My Choice",
-     "hours": "",
-     "price": "",
-     "url": "https://juvenes.fi/curve/"
-    },
-    {
-     "components": [
-      {
        "name": "Minilihapyöryköitä ja tulista tomaattikastiketta",
        "grams": 320,
        "kcal100": 180,
@@ -5160,13 +5330,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Twist",
+     "restaurant": "Curve",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "Lounas",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/twist/"
+     "url": "https://juvenes.fi/curve/"
     },
     {
      "components": [
@@ -5190,13 +5360,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Curve",
+     "restaurant": "Twist",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "Lounas",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/curve/"
+     "url": "https://juvenes.fi/twist/"
     },
     {
      "components": [
@@ -5320,13 +5490,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Twist",
+     "restaurant": "Curve",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "Kasvislounas",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/twist/"
+     "url": "https://juvenes.fi/curve/"
     },
     {
      "components": [
@@ -5370,13 +5540,43 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Curve",
+     "restaurant": "Twist",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "Kasvislounas",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/curve/"
+     "url": "https://juvenes.fi/twist/"
+    },
+    {
+     "components": [
+      {
+       "name": "Piaton perinteinen jouluateria",
+       "grams": 320,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 480,
+     "protein": 22,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Piato",
+     "operator": "Semma",
+     "campus": "Mattilanniemi",
+     "line": "From the table",
+     "hours": "10:30–16:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/"
     },
     {
      "components": [
@@ -5521,13 +5721,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Twist",
+     "restaurant": "Curve",
      "operator": "Juvenes",
      "campus": "JAMK",
-     "line": "Lounas",
+     "line": "My Choice",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/twist/"
+     "url": "https://juvenes.fi/curve/"
     },
     {
      "components": [
@@ -5561,13 +5761,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Curve",
+     "restaurant": "Twist",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "Lounas",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/curve/"
+     "url": "https://juvenes.fi/twist/"
     },
     {
      "components": [
@@ -5689,6 +5889,36 @@
      "hours": "11:00–19:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/"
+    },
+    {
+     "components": [
+      {
+       "name": "Kanatonta kasvismoussakaa",
+       "grams": 320,
+       "kcal100": 102,
+       "protein100": 5.3,
+       "estimated": false,
+       "fat100": 4.5,
+       "carbs100": 9.8,
+       "salt100": 0.8
+      }
+     ],
+     "kcal": 326,
+     "protein": 17,
+     "estimated": false,
+     "fat": 14.4,
+     "fatPartial": false,
+     "carbs": 31.4,
+     "carbsPartial": false,
+     "salt": 2.6,
+     "saltPartial": false,
+     "restaurant": "Piato",
+     "operator": "Semma",
+     "campus": "Mattilanniemi",
+     "line": "Lounas",
+     "hours": "10:30–16:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/"
     },
     {
      "components": [
@@ -5832,13 +6062,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Twist",
+     "restaurant": "Curve",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "My Soup",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/twist/"
+     "url": "https://juvenes.fi/curve/"
     },
     {
      "components": [
@@ -5862,13 +6092,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Curve",
+     "restaurant": "Twist",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "My Soup",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/curve/"
+     "url": "https://juvenes.fi/twist/"
     },
     {
      "components": [
@@ -5939,6 +6169,36 @@
      "hours": "10:30–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/ruusupuisto/ravintola-uno/"
+    },
+    {
+     "components": [
+      {
+       "name": "Täyteläistä kalakeittoa",
+       "grams": 350,
+       "kcal100": 48,
+       "protein100": 3.2,
+       "estimated": false,
+       "fat100": 1.4,
+       "carbs100": 5.5,
+       "salt100": 0.6
+      }
+     ],
+     "kcal": 168,
+     "protein": 11,
+     "estimated": false,
+     "fat": 4.9,
+     "fatPartial": false,
+     "carbs": 19.2,
+     "carbsPartial": false,
+     "salt": 2.1,
+     "saltPartial": false,
+     "restaurant": "Piato",
+     "operator": "Semma",
+     "campus": "Mattilanniemi",
+     "line": "Keitto",
+     "hours": "10:30–16:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/"
     },
     {
      "components": [
@@ -6030,6 +6290,36 @@
     {
      "components": [
       {
+       "name": "Fetapannupizzaa, pinaattia & cashewpähkinää",
+       "grams": 320,
+       "kcal100": 255,
+       "protein100": 11.2,
+       "estimated": false,
+       "fat100": 11.8,
+       "carbs100": 25.9,
+       "salt100": 1.1
+      }
+     ],
+     "kcal": 816,
+     "protein": 36,
+     "estimated": false,
+     "fat": 37.8,
+     "fatPartial": false,
+     "carbs": 82.9,
+     "carbsPartial": false,
+     "salt": 3.5,
+     "saltPartial": false,
+     "restaurant": "Piato",
+     "operator": "Semma",
+     "campus": "Mattilanniemi",
+     "line": "Lounas",
+     "hours": "10:30–16:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/"
+    },
+    {
+     "components": [
+      {
        "name": "Hunajaista kalkkunapataa",
        "grams": 320,
        "kcal100": 130,
@@ -6109,13 +6399,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Twist",
+     "restaurant": "Curve",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "Lounas",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/twist/"
+     "url": "https://juvenes.fi/curve/"
     },
     {
      "components": [
@@ -6149,13 +6439,53 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Curve",
+     "restaurant": "Twist",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "Lounas",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/curve/"
+     "url": "https://juvenes.fi/twist/"
+    },
+    {
+     "components": [
+      {
+       "name": "Kirjolohta, tandooria ja smetanaa",
+       "grams": 320,
+       "kcal100": 205,
+       "protein100": 14.2,
+       "estimated": false,
+       "fat100": 15.5,
+       "carbs100": 2.4,
+       "salt100": 0.8
+      },
+      {
+       "name": "Paahdettuja juureksia",
+       "grams": 100,
+       "kcal100": 68,
+       "protein100": 0.7,
+       "estimated": false,
+       "fat100": 1.6,
+       "carbs100": 12.4,
+       "salt100": 1
+      }
+     ],
+     "kcal": 724,
+     "protein": 46,
+     "estimated": false,
+     "fat": 51.2,
+     "fatPartial": false,
+     "carbs": 20.1,
+     "carbsPartial": false,
+     "salt": 3.6,
+     "saltPartial": false,
+     "restaurant": "Piato",
+     "operator": "Semma",
+     "campus": "Mattilanniemi",
+     "line": "From the table",
+     "hours": "10:30–16:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/"
     },
     {
      "components": [
@@ -6440,31 +6770,31 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Twist",
+     "restaurant": "Curve",
      "operator": "Juvenes",
      "campus": "JAMK",
-     "line": "Street Food",
+     "line": "My Choice",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/twist/"
+     "url": "https://juvenes.fi/curve/"
     },
     {
      "components": [
       {
-       "name": "Riisiä",
-       "grams": 175,
+       "name": "Broilerpataa kasviksilla",
+       "grams": 300,
        "kcal100": 130,
-       "protein100": 3,
+       "protein100": 9,
        "estimated": true,
        "fat100": null,
        "carbs100": null,
        "salt100": null
       },
       {
-       "name": "Broilerpataa kasviksilla",
-       "grams": 300,
+       "name": "Riisiä",
+       "grams": 175,
        "kcal100": 130,
-       "protein100": 9,
+       "protein100": 3,
        "estimated": true,
        "fat100": null,
        "carbs100": null,
@@ -6480,13 +6810,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Curve",
+     "restaurant": "Twist",
      "operator": "Juvenes",
      "campus": "JAMK",
-     "line": "My Choice",
+     "line": "Street Food",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/curve/"
+     "url": "https://juvenes.fi/twist/"
     },
     {
      "components": [
@@ -6590,13 +6920,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Twist",
+     "restaurant": "Curve",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "Kasvislounas",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/twist/"
+     "url": "https://juvenes.fi/curve/"
     },
     {
      "components": [
@@ -6620,13 +6950,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Curve",
+     "restaurant": "Twist",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "Kasvislounas",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/curve/"
+     "url": "https://juvenes.fi/twist/"
     },
     {
      "components": [
@@ -7002,32 +7332,62 @@
     {
      "components": [
       {
-       "name": "Juustoista tomaattikeittoa",
-       "grams": 400,
-       "kcal100": 60,
-       "protein100": 3,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
+       "name": "Broileripataa Sweet & Sour",
+       "grams": 320,
+       "kcal100": 98,
+       "protein100": 8.1,
+       "estimated": false,
+       "fat100": 4.4,
+       "carbs100": 5.9,
+       "salt100": 0.8
       }
      ],
-     "kcal": 240,
-     "protein": 12,
-     "estimated": true,
-     "fat": null,
+     "kcal": 314,
+     "protein": 26,
+     "estimated": false,
+     "fat": 14.1,
      "fatPartial": false,
-     "carbs": null,
+     "carbs": 18.9,
      "carbsPartial": false,
-     "salt": null,
+     "salt": 2.6,
      "saltPartial": false,
-     "restaurant": "Twist",
-     "operator": "Juvenes",
-     "campus": "JAMK",
-     "line": "My Soup",
-     "hours": "",
+     "restaurant": "Piato",
+     "operator": "Semma",
+     "campus": "Mattilanniemi",
+     "line": "Lounas",
+     "hours": "10:30–16:30",
      "price": "",
-     "url": "https://juvenes.fi/twist/"
+     "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/"
+    },
+    {
+     "components": [
+      {
+       "name": "Hernekeittoa",
+       "grams": 350,
+       "kcal100": 85,
+       "protein100": 5.7,
+       "estimated": false,
+       "fat100": 2.1,
+       "carbs100": 10.5,
+       "salt100": 0.6
+      }
+     ],
+     "kcal": 298,
+     "protein": 20,
+     "estimated": false,
+     "fat": 7.3,
+     "fatPartial": false,
+     "carbs": 36.8,
+     "carbsPartial": false,
+     "salt": 2.1,
+     "saltPartial": false,
+     "restaurant": "Piato",
+     "operator": "Semma",
+     "campus": "Mattilanniemi",
+     "line": "Keitto",
+     "hours": "10:30–16:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/"
     },
     {
      "components": [
@@ -7058,6 +7418,36 @@
      "hours": "",
      "price": "",
      "url": "https://juvenes.fi/curve/"
+    },
+    {
+     "components": [
+      {
+       "name": "Juustoista tomaattikeittoa",
+       "grams": 400,
+       "kcal100": 60,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 240,
+     "protein": 12,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Twist",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "My Soup",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/twist/"
     },
     {
      "components": [
