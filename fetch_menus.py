@@ -79,11 +79,15 @@ HEURISTICS = [
     (r"lohi|kirjolohi|muikku", 190, 18),
     (r"kala|seiti|turska|ahven|kampela", 150, 14),
     (r"broiler|kana|kalkkun|koipi", 170, 18),
-    (r"jauheliha|liha|possu|porsa|nauta|härkä|lammas|pihvi", 180, 15),
+    (r"vega\w* mureke|kasvismureke", 150, 10),
+    (r"jauheliha|liha|possu|porsa|nauta|härkä|lammas|pihvi|kinkku|paisti|mureke", 180, 15),
+    (r"silli", 180, 9),
     (r"ohukai|lettu|pannukak", 180, 6),
     (r"majoneesi|aioli|dippi|bearnaise", 350, 1),
     (r"kermaviili|jogurtti|smetana|tsatsiki|gurtti", 120, 3),
     (r"kastike", 110, 3),
+    (r"salaatti|rosolli", 90, 2),
+    (r"herne", 80, 5),
     (r"muusi|sose", 90, 2),
     (r"paahd\w* \w*perun|lohko", 130, 2),
     (r"perun", 80, 2),
@@ -93,9 +97,15 @@ HEURISTICS = [
 SIDE = re.compile(r"perun|muusi|sose|riisi|nuudel|ranskalai|bulgur|couscous|ohra", re.I)
 SAUCE = re.compile(r"kastik|majoneesi|aioli|dippi|kermaviili|jogurtti|smetana|tsatsiki|gurtti|raita|bearnaise|relish|voi\b", re.I)
 SMALL = re.compile(r"hillo|puoluk|survos|ketsupp|sipulia|sinappi|chutney|pesto", re.I)
-EXCLUDE = re.compile(r"kasvislisäke|salaattipöytä|salaatti$|leipä|valinnaista proteiin|saatavilla|kysyttäessä", re.I)
+EXCLUDE = re.compile(r"kasvislisäke|salaattipöytä|salaatti$|leipä|valinnaista proteiin|saatavilla|kysyttäessä|^linja \d", re.I)
 SOUP = re.compile(r"keitto", re.I)
 TOPPING = re.compile(r"raejuusto|kananmuna|kananmunaa", re.I)
+DESSERT = re.compile(r"torttu|glög|kakku|kiisseli|jälkiruo|pulla\b|keksi|vispipuuro|mehu\b|kahvi\b|leivos|jäätelö", re.I)
+
+PLATE_MAX_G = 650      # tavallisen annoksen arvioitujen osien yläraja grammoina
+BUFFET_MIN = 6         # näin monta osaa (jälkiruoat pois lukien) => noutopöytä
+BUFFET_PLATE_G = 550   # noutopöydästä otetun lautasen arvioitu paino
+BUFFET_MAIN_G = 150    # noutopöydän pääruoka (esim. kinkku) ennen skaalausta
 
 
 def heuristic(name: str):
@@ -132,20 +142,48 @@ def build_meal(components_raw):
     Rasvalle, hiilihydraateille ja suolalle ei tehdä arvioita: puuttuva arvo jää tyhjäksi.
     """
     comps = [tuple(c) + (None,) * (5 - len(c)) for c in components_raw if c[0] and not EXCLUDE.search(c[0])]
+    # jälkiruoat ja juomat pois (paitsi jos ne ovat koko annos)
+    comps = comps[:1] + [c for c in comps[1:] if not DESSERT.search(c[0])]
     if not comps:
         return None
+    buffet = len(comps) >= BUFFET_MIN
+    if buffet:
+        # noutopöytä: pääruoaksi proteiinipitoisin osa (esim. kinkku), ei listan ensimmäinen salaatti
+        def prot_of(c):
+            return c[2] if c[2] is not None else heuristic(c[0])[1]
+        top = max(range(len(comps)), key=lambda i: prot_of(comps[i]))
+        comps = [comps[top]] + comps[:top] + comps[top + 1:]
     has_side = any(SIDE.search(c[0]) for c in comps[1:])
-    out, kcal_sum, prot_sum, estimated = [], 0.0, 0.0, False
+
+    grams = []
+    for i, c in enumerate(comps):
+        if c[3] and not buffet:
+            grams.append(c[3])
+        elif buffet:
+            grams.append(BUFFET_MAIN_G if i == 0 else default_grams(c[0], False, has_side))
+        else:
+            grams.append(default_grams(c[0], i == 0, has_side))
+    # Lautaselle mahtuu rajallisesti: jos oletusmäärien summa ylittää rajan, kaikkia arvioituja
+    # määriä pienennetään samassa suhteessa.
+    limit = BUFFET_PLATE_G if buffet else PLATE_MAX_G
+    # Noutopöydässä ravintolan grammat (esim. Jamixin 5 g kinkkua) eivät kuvaa lautasta, joten skaalataan kaikki.
+    given = [bool(c[3]) and not buffet for c in comps]
+    fixed = sum(g for g, k in zip(grams, given) if k)
+    flexible = sum(g for g, k in zip(grams, given) if not k)
+    if flexible and fixed + flexible > limit:
+        f = max(limit - fixed, 0) / flexible
+        grams = [g if k else max(5, round(g * f / 5) * 5) for g, k in zip(grams, given)]
+
+    out, kcal_sum, prot_sum, estimated = [], 0.0, 0.0, buffet
     extra_sum = {k: 0.0 for k in EXTRA_KEYS}
     extra_missing = {k: False for k in EXTRA_KEYS}
-    for i, (name, kcal100, prot100, grams, extra) in enumerate(comps):
+    for (name, kcal100, prot100, _, extra), g in zip(comps, grams):
         est = False
         if kcal100 is None:
             kcal100, prot100 = heuristic(name)
             est = True
         if prot100 is None:
             prot100 = heuristic(name)[1]
-        g = grams if grams else default_grams(name, i == 0, has_side)
         kcal_sum += kcal100 * g / 100
         prot_sum += prot100 * g / 100
         estimated |= est
@@ -159,6 +197,8 @@ def build_meal(components_raw):
                 extra_sum[k] += v * g / 100
         out.append(comp)
     meal = {"components": out, "kcal": round(kcal_sum), "protein": round(prot_sum), "estimated": estimated}
+    if buffet:
+        meal["buffet"] = True
     for k in EXTRA_KEYS:
         # summa vain jos ainakin yhdellä osalla on arvo; "partial" kertoo että osa puuttuu
         has_any = any(c[k + "100"] is not None for c in out)

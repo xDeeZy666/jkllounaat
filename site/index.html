@@ -127,7 +127,8 @@
   <p class="note">
     Luvut ovat koko annoksen arvioita. Semman ja Sodexon (Nova) ruoissa käytetään ravintolan ilmoittamia arvoja / 100 g,
     Juveneksen (Twist, Curve, Cube) ruoissa ravintoarvot on arvioitu ruokalajin perusteella (merkintä ≈).
-    Annoskoot ovat arvioita (pääruoka n. 220 g lisukkeen kanssa, 320 g ilman, lisuke 150 g, kastike 50 g).
+    Annoskoot ovat arvioita (pääruoka n. 220 g lisukkeen kanssa, 320 g ilman, lisuke 150 g, kastike 50 g; koko lautanen enintään 650 g).
+    Noutopöydistä (esim. jouluateria, jossa on monta osaa) lasketaan n. 550 g lautanen, jossa on vähän kaikkea; jälkiruoat ja juomat jätetään pois.
     <br><br>
     Paras-järjestys huomioi sekä energian että proteiinin: jokainen proteiinigramma lasketaan 8 kcal:n arvoiseksi
     (enintään 60 g asti), joten esim. 800 kcal / 60 g menee 900 kcal / 30 g:n edelle.
@@ -213,7 +214,7 @@ function renderList() {
         <span class="nums">
           <div class="kcal ${level(m.kcal, LEVELS.kcal)}">${m.estimated ? "≈" : ""}${m.kcal}<small> kcal</small></div>
           <div class="prot ${level(m.protein, LEVELS.protein)}">${m.protein} g prot.</div>
-          ${m.estimated ? `<div class="est">arvio</div>` : ""}
+          ${m.buffet ? `<div class="est">noutopöytä · arvio</div>` : m.estimated ? `<div class="est">arvio</div>` : ""}
         </span>
       </button>
       <div class="detail">

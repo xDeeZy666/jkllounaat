@@ -1,5 +1,5 @@
 // Yksinkertainen service worker: sivu toimii myös ilman verkkoa viimeisimmillä tiedoilla.
-const CACHE = "jkl-lounaat-v3";
+const CACHE = "jkl-lounaat-v4";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", (e) => {
