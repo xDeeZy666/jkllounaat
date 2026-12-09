@@ -44,7 +44,7 @@ SKIP_MEAL = re.compile(r"puuro", re.I)
 
 # ---------------------------------------------------------------- HTTP
 
-def get_json(url: str, retries: int = 2):
+def get_json(url: str, retries: int = 4):
     for attempt in range(retries + 1):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
@@ -53,7 +53,7 @@ def get_json(url: str, retries: int = 2):
             if attempt == retries:
                 print(f"  VIRHE {url}: {e}", file=sys.stderr)
                 return None
-            time.sleep(1.5)
+            time.sleep(2 * (attempt + 1))
 
 
 # ---------------------------------------------------------------- arviot
@@ -415,13 +415,47 @@ def fetch_sodexo(d: date):
 
 # ---------------------------------------------------------------- main
 
+SOURCES = [("semma", fetch_semma), ("jamix", fetch_jamix), ("sodexo", fetch_sodexo)]
+JAMIX_RESTAURANTS = set(JAMIX_NAMES.values())
+SODEXO_RESTAURANTS = {name for name, _, _ in SODEXO}
+
+
+def source_of(meal) -> str:
+    if meal.get("source"):
+        return meal["source"]
+    r = meal.get("restaurant")
+    return "jamix" if r in JAMIX_RESTAURANTS else "sodexo" if r in SODEXO_RESTAURANTS else "semma"
+
+
+def load_previous() -> dict:
+    """Edellinen menus.json päivämäärittäin, jotta tilapäisesti epäonnistunut lähde ei tyhjennä listaa."""
+    try:
+        data = json.loads(OUT.read_text(encoding="utf-8"))
+        return {d["date"]: d["meals"] for d in data.get("days", [])}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
 def main():
     today = datetime.now(TZ).date()
+    previous = load_previous()
     days = []
     for i in range(DAYS_AHEAD + 1):
         d = today + timedelta(days=i)
         print(f"{d} ...", file=sys.stderr)
-        meals = fetch_semma(d) + fetch_jamix(d) + fetch_sodexo(d)
+        meals = []
+        for src, fetch in SOURCES:
+            got = fetch(d)
+            for m in got:
+                m["source"] = src
+            if not got:
+                # Lähde ei palauttanut mitään (esim. aikakatkaisu GitHubin palvelimelta):
+                # pidetään edellisen haun ateriat tälle päivälle, jos niitä oli.
+                old = [m for m in previous.get(d.isoformat(), []) if source_of(m) == src]
+                if old:
+                    print(f"::warning::{src} {d}: ei vastausta, käytetään edellistä hakua ({len(old)} ateriaa)", file=sys.stderr)
+                    got = old
+            meals += got
         if not meals:
             continue
         meals.sort(key=lambda m: m["kcal"], reverse=True)
