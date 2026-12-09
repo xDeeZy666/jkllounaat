@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T13:28+02:00",
+ "generated": "2026-12-09T18:28+02:00",
  "days": [
   {
    "date": "2026-12-09",
@@ -1014,37 +1014,6 @@
     {
      "components": [
       {
-       "name": "Lohikiusausta",
-       "grams": 320,
-       "kcal100": 140,
-       "protein100": 6,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 448,
-     "protein": 19,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Ilokivi",
-     "operator": "Semma",
-     "campus": "Seminaarinmäki",
-     "line": "Lounas",
-     "hours": "10:45–16:00",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
        "name": "Härkäfajitaspataa",
        "grams": 150,
        "kcal100": 130,
@@ -1712,7 +1681,7 @@
     {
      "components": [
       {
-       "name": "Broilerinakkikastiketta",
+       "name": "Nakkikastiketta",
        "grams": 300,
        "kcal100": 230,
        "protein100": 9,
@@ -1759,6 +1728,37 @@
      "price": "",
      "url": "https://juvenes.fi/cube/",
      "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Juustokuorrutettua uunimakkaraa",
+       "grams": 320,
+       "kcal100": 267,
+       "protein100": 10.6,
+       "estimated": false,
+       "fat100": 21.6,
+       "carbs100": 7.5,
+       "salt100": 1.9
+      }
+     ],
+     "kcal": 854,
+     "protein": 34,
+     "estimated": false,
+     "fat": 69.1,
+     "fatPartial": false,
+     "carbs": 24.0,
+     "carbsPartial": false,
+     "salt": 6.1,
+     "saltPartial": false,
+     "restaurant": "Ylistö",
+     "operator": "Semma",
+     "campus": "Ylistönrinne",
+     "line": "Lounas",
+     "hours": "10:30–14:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
+     "source": "semma"
     },
     {
      "components": [
@@ -1963,47 +1963,6 @@
      "hours": "10:30–16:30",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Juustokuorrutettua uunimakkaraa",
-       "grams": 220,
-       "kcal100": 267,
-       "protein100": 10.6,
-       "estimated": false,
-       "fat100": 21.6,
-       "carbs100": 7.5,
-       "salt100": 1.9
-      },
-      {
-       "name": "Perunamuusia",
-       "grams": 150,
-       "kcal100": 85,
-       "protein100": 1.6,
-       "estimated": false,
-       "fat100": 1.9,
-       "carbs100": 15.1,
-       "salt100": 0.3
-      }
-     ],
-     "kcal": 715,
-     "protein": 26,
-     "estimated": false,
-     "fat": 50.4,
-     "fatPartial": false,
-     "carbs": 39.1,
-     "carbsPartial": false,
-     "salt": 4.6,
-     "saltPartial": false,
-     "restaurant": "Ylistö",
-     "operator": "Semma",
-     "campus": "Ylistönrinne",
-     "line": "Lounas",
-     "hours": "10:30–14:30",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
      "source": "semma"
     },
     {
@@ -3611,47 +3570,6 @@
     {
      "components": [
       {
-       "name": "Perinteinen jouluateria",
-       "grams": 320,
-       "kcal100": 150,
-       "protein100": 7,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Vegaaninen jouluateria",
-       "grams": 100,
-       "kcal100": 150,
-       "protein100": 7,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 630,
-     "protein": 29,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Ylistö",
-     "operator": "Semma",
-     "campus": "Ylistönrinne",
-     "line": "Paistopistelounas linjasta",
-     "hours": "10:30–14:00",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
        "name": "Kana-caesarbagel",
        "grams": 250,
        "kcal100": 250,
@@ -4212,6 +4130,37 @@
      "price": "",
      "url": "https://juvenes.fi/cube/",
      "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Perinteinen jouluateria (sis. glögin ja joulutortun)",
+       "grams": 320,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 480,
+     "protein": 22,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Ylistö",
+     "operator": "Semma",
+     "campus": "Ylistönrinne",
+     "line": "Paistopistelounas linjasta",
+     "hours": "10:30–14:00",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
+     "source": "semma"
     },
     {
      "components": [
@@ -5802,6 +5751,47 @@
     {
      "components": [
       {
+       "name": "Porkkana-kvinoapyöryköitä",
+       "grams": 320,
+       "kcal100": 192,
+       "protein100": 6.6,
+       "estimated": false,
+       "fat100": 10.5,
+       "carbs100": 14.7,
+       "salt100": 0.9
+      },
+      {
+       "name": "Tomaatti-basilikajogurttia",
+       "grams": 50,
+       "kcal100": 102,
+       "protein100": 4.1,
+       "estimated": false,
+       "fat100": 5.7,
+       "carbs100": 6.2,
+       "salt100": 0.9
+      }
+     ],
+     "kcal": 665,
+     "protein": 23,
+     "estimated": false,
+     "fat": 36.5,
+     "fatPartial": false,
+     "carbs": 50.1,
+     "carbsPartial": false,
+     "salt": 3.3,
+     "saltPartial": false,
+     "restaurant": "Ylistö",
+     "operator": "Semma",
+     "campus": "Ylistönrinne",
+     "line": "Lounas",
+     "hours": "10:30–14:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
        "name": "Uunimakkaraa",
        "grams": 220,
        "kcal100": 230,
@@ -6131,6 +6121,37 @@
     {
      "components": [
       {
+       "name": "Kebab valkosipuliperunoilla",
+       "grams": 320,
+       "kcal100": 126,
+       "protein100": 6,
+       "estimated": false,
+       "fat100": 6.3,
+       "carbs100": 10.5,
+       "salt100": 0.9
+      }
+     ],
+     "kcal": 403,
+     "protein": 19,
+     "estimated": false,
+     "fat": 20.2,
+     "fatPartial": false,
+     "carbs": 33.6,
+     "carbsPartial": false,
+     "salt": 2.9,
+     "saltPartial": false,
+     "restaurant": "Ylistö",
+     "operator": "Semma",
+     "campus": "Ylistönrinne",
+     "line": "Paistopistelounas linjasta",
+     "hours": "10:30–14:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
        "name": "Lohikeittoa",
        "grams": 350,
        "kcal100": 45,
@@ -6225,6 +6246,37 @@
     {
      "components": [
       {
+       "name": "Tulista ja aromaattista kanacurrya - Madras Chicken",
+       "grams": 320,
+       "kcal100": 90,
+       "protein100": 4.5,
+       "estimated": false,
+       "fat100": 4.8,
+       "carbs100": 7,
+       "salt100": 0.8
+      }
+     ],
+     "kcal": 288,
+     "protein": 14,
+     "estimated": false,
+     "fat": 15.4,
+     "fatPartial": false,
+     "carbs": 22.4,
+     "carbsPartial": false,
+     "salt": 2.6,
+     "saltPartial": false,
+     "restaurant": "Ylistö",
+     "operator": "Semma",
+     "campus": "Ylistönrinne",
+     "line": "Lounas",
+     "hours": "10:30–14:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
        "name": "Juuressosekeitto",
        "grams": 330,
        "kcal100": 60,
@@ -6290,6 +6342,47 @@
    "date": "2026-12-15",
    "weekday": "Tiistai",
    "meals": [
+    {
+     "components": [
+      {
+       "name": "Rapeaa kanaa - Crispy chicken",
+       "grams": 320,
+       "kcal100": 277,
+       "protein100": 17.1,
+       "estimated": false,
+       "fat100": 19.2,
+       "carbs100": 9.2,
+       "salt100": 1.1
+      },
+      {
+       "name": "Bearnaisea",
+       "grams": 50,
+       "kcal100": 452,
+       "protein100": 1.5,
+       "estimated": false,
+       "fat100": 50,
+       "carbs100": 2,
+       "salt100": 0.9
+      }
+     ],
+     "kcal": 1112,
+     "protein": 55,
+     "estimated": false,
+     "fat": 86.4,
+     "fatPartial": false,
+     "carbs": 30.4,
+     "carbsPartial": false,
+     "salt": 4.0,
+     "saltPartial": false,
+     "restaurant": "Ylistö",
+     "operator": "Semma",
+     "campus": "Ylistönrinne",
+     "line": "Paistopistelounas linjasta",
+     "hours": "10:30–14:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
+     "source": "semma"
+    },
     {
      "components": [
       {
@@ -6673,6 +6766,37 @@
     {
      "components": [
       {
+       "name": "Kylmäsavulohipastaa ja tilliä",
+       "grams": 320,
+       "kcal100": 143,
+       "protein100": 6.7,
+       "estimated": false,
+       "fat100": 4.8,
+       "carbs100": 17.5,
+       "salt100": 0.6
+      }
+     ],
+     "kcal": 458,
+     "protein": 21,
+     "estimated": false,
+     "fat": 15.4,
+     "fatPartial": false,
+     "carbs": 56.0,
+     "carbsPartial": false,
+     "salt": 1.9,
+     "saltPartial": false,
+     "restaurant": "Ylistö",
+     "operator": "Semma",
+     "campus": "Ylistönrinne",
+     "line": "Lounas",
+     "hours": "10:30–14:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
        "name": "Punajuuri-nyhtökauravuoka",
        "grams": 320,
        "kcal100": 140,
@@ -6959,6 +7083,37 @@
      "price": "",
      "url": "https://juvenes.fi/curve/",
      "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Halloumia mausteisessa tomaatti-jogurttikastikkeessa - Shahi Paneer",
+       "grams": 320,
+       "kcal100": 84,
+       "protein100": 4.6,
+       "estimated": false,
+       "fat100": 3.4,
+       "carbs100": 8.5,
+       "salt100": 0.7
+      }
+     ],
+     "kcal": 269,
+     "protein": 15,
+     "estimated": false,
+     "fat": 10.9,
+     "fatPartial": false,
+     "carbs": 27.2,
+     "carbsPartial": false,
+     "salt": 2.2,
+     "saltPartial": false,
+     "restaurant": "Ylistö",
+     "operator": "Semma",
+     "campus": "Ylistönrinne",
+     "line": "Lounas",
+     "hours": "10:30–14:30",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
+     "source": "semma"
     }
    ]
   }
