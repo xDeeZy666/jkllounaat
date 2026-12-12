@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T03:47+02:00",
+ "generated": "2026-12-12T20:00+02:00",
  "days": [
   {
    "date": "2026-12-12",
@@ -141,37 +141,6 @@
     {
      "components": [
       {
-       "name": "HotDog pulled pork rajoitettu erä!",
-       "grams": 320,
-       "kcal100": 150,
-       "protein100": 7,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 480,
-     "protein": 22,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Rentukka",
-     "operator": "Semma",
-     "campus": "Muut",
-     "line": "Paistopiste",
-     "hours": "12:00–17:00",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
        "name": "Kookos-tofukorma",
        "grams": 220,
        "kcal100": 120,
@@ -255,37 +224,6 @@
     {
      "components": [
       {
-       "name": "Broilerikiusausta",
-       "grams": 320,
-       "kcal100": 124,
-       "protein100": 4.7,
-       "estimated": false,
-       "fat100": 5,
-       "carbs100": 14.8,
-       "salt100": 0.5
-      }
-     ],
-     "kcal": 397,
-     "protein": 15,
-     "estimated": false,
-     "fat": 16.0,
-     "fatPartial": false,
-     "carbs": 47.4,
-     "carbsPartial": false,
-     "salt": 1.6,
-     "saltPartial": false,
-     "restaurant": "Rentukka",
-     "operator": "Semma",
-     "campus": "Muut",
-     "line": "Lounas",
-     "hours": "12:00–17:00",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
        "name": "Nakkistroganoffia",
        "grams": 320,
        "kcal100": 93,
@@ -312,47 +250,6 @@
      "hours": "",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Mausteista kasvispataa",
-       "grams": 220,
-       "kcal100": 72,
-       "protein100": 4.2,
-       "estimated": false,
-       "fat100": 1.9,
-       "carbs100": 9.2,
-       "salt100": 0.5
-      },
-      {
-       "name": "Keitettyjä perunoita",
-       "grams": 150,
-       "kcal100": 86,
-       "protein100": 2,
-       "estimated": false,
-       "fat100": 0.2,
-       "carbs100": 18.5,
-       "salt100": null
-      }
-     ],
-     "kcal": 287,
-     "protein": 12,
-     "estimated": false,
-     "fat": 4.5,
-     "fatPartial": false,
-     "carbs": 48.0,
-     "carbsPartial": false,
-     "salt": 1.1,
-     "saltPartial": true,
-     "restaurant": "Rentukka",
-     "operator": "Semma",
-     "campus": "Muut",
-     "line": "Lounas",
-     "hours": "12:00–17:00",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
      "source": "semma"
     },
     {
@@ -635,7 +532,7 @@
      "line": "Kotiruoka",
      "hours": "",
      "price": "3,10 €",
-     "title": "Kesäkurpitsa-halloumipihvejä, , Lohkoperunoita",
+     "title": "Kesäkurpitsa-halloumipihvejä, lohkoperunoita",
      "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
      "source": "sodexo"
     },
@@ -714,7 +611,7 @@
     {
      "components": [
       {
-       "name": "Lohikeittoa",
+       "name": "Kermainen lohikeitto",
        "grams": 350,
        "kcal100": 60,
        "protein100": 3,
@@ -722,20 +619,10 @@
        "fat100": null,
        "carbs100": null,
        "salt100": null
-      },
-      {
-       "name": "Lohikuutio",
-       "grams": 100,
-       "kcal100": 190,
-       "protein100": 18,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
       }
      ],
-     "kcal": 400,
-     "protein": 28,
+     "kcal": 210,
+     "protein": 10,
      "estimated": true,
      "fat": null,
      "fatPartial": false,
@@ -749,7 +636,7 @@
      "line": "Keitto",
      "hours": "",
      "price": "3,10 €",
-     "title": "Lohikeittoa, Lohikuutio",
+     "title": "Kermainen lohikeitto",
      "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
      "source": "sodexo"
     }
