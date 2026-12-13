@@ -1,291 +1,6 @@
 {
- "generated": "2026-12-12T20:00+02:00",
+ "generated": "2026-12-13T19:29+02:00",
  "days": [
-  {
-   "date": "2026-12-12",
-   "weekday": "Lauantai",
-   "meals": [
-    {
-     "components": [
-      {
-       "name": "Jauhelihakastiketta",
-       "grams": 320,
-       "kcal100": 180,
-       "protein100": 15,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Cappelli pastaa",
-       "grams": 100,
-       "kcal100": 160,
-       "protein100": 6,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Jauhelihakastiketta (gluteeniton)",
-       "grams": 50,
-       "kcal100": 180,
-       "protein100": 15,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Fusilli pastaa (gluteeniton)",
-       "grams": 100,
-       "kcal100": 160,
-       "protein100": 6,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 986,
-     "protein": 68,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Ilokivi",
-     "operator": "Semma",
-     "campus": "Seminaarinmäki",
-     "line": "Lounas",
-     "hours": "",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Paneroitua kampelafileetä feta-pinaattitäytteellä",
-       "grams": 320,
-       "kcal100": 285,
-       "protein100": 10,
-       "estimated": false,
-       "fat100": 16.8,
-       "carbs100": 22.4,
-       "salt100": 1.3
-      },
-      {
-       "name": "Paahdettuja juureksia",
-       "grams": 100,
-       "kcal100": 68,
-       "protein100": 0.7,
-       "estimated": false,
-       "fat100": 1.6,
-       "carbs100": 12.4,
-       "salt100": 1
-      }
-     ],
-     "kcal": 980,
-     "protein": 33,
-     "estimated": false,
-     "fat": 55.4,
-     "fatPartial": false,
-     "carbs": 84.1,
-     "carbsPartial": false,
-     "salt": 5.2,
-     "saltPartial": false,
-     "restaurant": "Piato",
-     "operator": "Semma",
-     "campus": "Mattilanniemi",
-     "line": "From the table",
-     "hours": "",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Porkkanapihvejä",
-       "grams": 320,
-       "kcal100": 218,
-       "protein100": 4.3,
-       "estimated": false,
-       "fat100": 12,
-       "carbs100": 21.8,
-       "salt100": 1
-      }
-     ],
-     "kcal": 698,
-     "protein": 14,
-     "estimated": false,
-     "fat": 38.4,
-     "fatPartial": false,
-     "carbs": 69.8,
-     "carbsPartial": false,
-     "salt": 3.2,
-     "saltPartial": false,
-     "restaurant": "Piato",
-     "operator": "Semma",
-     "campus": "Mattilanniemi",
-     "line": "Lounas",
-     "hours": "",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Kookos-tofukorma",
-       "grams": 220,
-       "kcal100": 120,
-       "protein100": 6,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Riisiä",
-       "grams": 150,
-       "kcal100": 130,
-       "protein100": 3,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 459,
-     "protein": 18,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Ilokivi",
-     "operator": "Semma",
-     "campus": "Seminaarinmäki",
-     "line": "Lounas",
-     "hours": "",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Vuohenjuustolla gratinoitua kasvispihviä",
-       "grams": 220,
-       "kcal100": 120,
-       "protein100": 6,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "paahdettua perunaa",
-       "grams": 150,
-       "kcal100": 130,
-       "protein100": 2,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 459,
-     "protein": 16,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Nova",
-     "operator": "Sodexo",
-     "campus": "Sairaala Nova",
-     "line": "Kotiruoka",
-     "hours": "",
-     "price": "3,10 €",
-     "title": "Vuohenjuustolla gratinoitua kasvispihviä ja paahdettua perunaa",
-     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
-     "source": "sodexo"
-    },
-    {
-     "components": [
-      {
-       "name": "Nakkistroganoffia",
-       "grams": 320,
-       "kcal100": 93,
-       "protein100": 3.9,
-       "estimated": false,
-       "fat100": 5.3,
-       "carbs100": 6.4,
-       "salt100": 0.8
-      }
-     ],
-     "kcal": 298,
-     "protein": 12,
-     "estimated": false,
-     "fat": 17.0,
-     "fatPartial": false,
-     "carbs": 20.5,
-     "carbsPartial": false,
-     "salt": 2.6,
-     "saltPartial": false,
-     "restaurant": "Piato",
-     "operator": "Semma",
-     "campus": "Mattilanniemi",
-     "line": "Lounas",
-     "hours": "",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Kermainen lohikeitto",
-       "grams": 350,
-       "kcal100": 60,
-       "protein100": 3,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 210,
-     "protein": 10,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Nova",
-     "operator": "Sodexo",
-     "campus": "Sairaala Nova",
-     "line": "Keitto",
-     "hours": "",
-     "price": "3,10 €",
-     "title": "Kermainen lohikeitto",
-     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
-     "source": "sodexo"
-    }
-   ]
-  },
   {
    "date": "2026-12-13",
    "weekday": "Sunnuntai",
@@ -293,7 +8,7 @@
     {
      "components": [
       {
-       "name": "Possunleike keittiön tapaan",
+       "name": "Porsaan grillipihvi",
        "grams": 220,
        "kcal100": 215,
        "protein100": 20,
@@ -742,57 +457,6 @@
     {
      "components": [
       {
-       "name": "Rapeat kalapalat",
-       "grams": 220,
-       "kcal100": 242,
-       "protein100": 11.8,
-       "estimated": false,
-       "fat100": 10.8,
-       "carbs100": 24,
-       "salt100": 0.7
-      },
-      {
-       "name": "Tartarkastiketta",
-       "grams": 50,
-       "kcal100": 228,
-       "protein100": 0.3,
-       "estimated": false,
-       "fat100": 13.9,
-       "carbs100": 13.8,
-       "salt100": 0.8
-      },
-      {
-       "name": "Porkkana-perunasosetta",
-       "grams": 150,
-       "kcal100": 78,
-       "protein100": 1.5,
-       "estimated": false,
-       "fat100": 2,
-       "carbs100": 13.1,
-       "salt100": 0.5
-      }
-     ],
-     "kcal": 763,
-     "protein": 28,
-     "estimated": false,
-     "fat": 33.7,
-     "fatPartial": false,
-     "carbs": 79.3,
-     "carbsPartial": false,
-     "salt": 2.7,
-     "saltPartial": false,
-     "restaurant": "Rentukka",
-     "operator": "Semma",
-     "campus": "Muut",
-     "line": "Lounas",
-     "hours": "11:00–19:00",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
        "name": "Jauhelihalasagnettea",
        "grams": 470,
        "kcal100": 150,
@@ -891,57 +555,6 @@
      "hours": "10:30–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/mattilanniemi/ravintola-piato/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Currylla maustettuja kukkakaalipyöryköitä - Aloo Gobi",
-       "grams": 220,
-       "kcal100": 191,
-       "protein100": 3,
-       "estimated": false,
-       "fat100": 13.6,
-       "carbs100": 12.6,
-       "salt100": 1.4
-      },
-      {
-       "name": "Tartarkastiketta",
-       "grams": 50,
-       "kcal100": 228,
-       "protein100": 0.3,
-       "estimated": false,
-       "fat100": 13.9,
-       "carbs100": 13.8,
-       "salt100": 0.8
-      },
-      {
-       "name": "Paahdettua perunaa",
-       "grams": 150,
-       "kcal100": 100,
-       "protein100": 2,
-       "estimated": false,
-       "fat100": 1.5,
-       "carbs100": 19.1,
-       "salt100": 0.4
-      }
-     ],
-     "kcal": 684,
-     "protein": 10,
-     "estimated": false,
-     "fat": 39.1,
-     "fatPartial": false,
-     "carbs": 63.3,
-     "carbsPartial": false,
-     "salt": 4.1,
-     "saltPartial": false,
-     "restaurant": "Rentukka",
-     "operator": "Semma",
-     "campus": "Muut",
-     "line": "Lounas",
-     "hours": "11:00–19:00",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
      "source": "semma"
     },
     {
@@ -1306,6 +919,47 @@
     {
      "components": [
       {
+       "name": "Mausteista kasvispataa A, L, M, G, Veg, ILM",
+       "grams": 220,
+       "kcal100": 130,
+       "protein100": 9,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Riisiä A, L, M, G, Veg",
+       "grams": 150,
+       "kcal100": 130,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 481,
+     "protein": 24,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Rentukka",
+     "operator": "Semma",
+     "campus": "Muut",
+     "line": "Lounas",
+     "hours": "11:00–19:00",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
        "name": "Spagettia",
        "grams": 320,
        "kcal100": 135,
@@ -1344,6 +998,37 @@
      "title": "Tomaattinen tonnikalakastike ja spagetti",
      "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
      "source": "sodexo"
+    },
+    {
+     "components": [
+      {
+       "name": "Broilerikiusausta A, L, G",
+       "grams": 320,
+       "kcal100": 140,
+       "protein100": 6,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 448,
+     "protein": 19,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Rentukka",
+     "operator": "Semma",
+     "campus": "Muut",
+     "line": "Lounas",
+     "hours": "11:00–19:00",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
+     "source": "semma"
     },
     {
      "components": [
@@ -5536,6 +5221,86 @@
      "price": "",
      "url": "https://juvenes.fi/curve/",
      "source": "jamix"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Lauantai",
+   "meals": [
+    {
+     "components": [
+      {
+       "name": "Kikherne-kesäkurpitsakormaa",
+       "grams": 220,
+       "kcal100": 123,
+       "protein100": 4.8,
+       "estimated": false,
+       "fat100": 5.35,
+       "carbs100": 11.68,
+       "salt100": 0.8
+      },
+      {
+       "name": "Villiriisiä",
+       "grams": 150,
+       "kcal100": 118,
+       "protein100": 2.8,
+       "estimated": false,
+       "fat100": 1.28,
+       "carbs100": 23.33,
+       "salt100": 0.2
+      }
+     ],
+     "kcal": 448,
+     "protein": 15,
+     "estimated": false,
+     "fat": 13.7,
+     "fatPartial": false,
+     "carbs": 60.7,
+     "carbsPartial": false,
+     "salt": 2.1,
+     "saltPartial": false,
+     "restaurant": "Nova",
+     "operator": "Sodexo",
+     "campus": "Sairaala Nova",
+     "line": "Kotiruoka",
+     "hours": "",
+     "price": "3,10 €",
+     "title": "Kikherne kasviskorma ja villiriisi",
+     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
+     "source": "sodexo"
+    },
+    {
+     "components": [
+      {
+       "name": "Kermainen lohikeitto",
+       "grams": 350,
+       "kcal100": 60,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 210,
+     "protein": 10,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Nova",
+     "operator": "Sodexo",
+     "campus": "Sairaala Nova",
+     "line": "Keitto",
+     "hours": "",
+     "price": "3,10 €",
+     "title": "Kermainen lohikeitto",
+     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
+     "source": "sodexo"
     }
    ]
   }
