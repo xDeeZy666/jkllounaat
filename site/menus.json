@@ -1,362 +1,6 @@
 {
- "generated": "2026-12-13T19:29+02:00",
+ "generated": "2026-12-14T20:59+02:00",
  "days": [
-  {
-   "date": "2026-12-13",
-   "weekday": "Sunnuntai",
-   "meals": [
-    {
-     "components": [
-      {
-       "name": "Porsaan grillipihvi",
-       "grams": 220,
-       "kcal100": 215,
-       "protein100": 20,
-       "estimated": false,
-       "fat100": 9.1,
-       "carbs100": 12.7,
-       "salt100": 1.1
-      },
-      {
-       "name": "Bearnaisea",
-       "grams": 50,
-       "kcal100": 452,
-       "protein100": 1.5,
-       "estimated": false,
-       "fat100": 50,
-       "carbs100": 2,
-       "salt100": 0.9
-      },
-      {
-       "name": "Lohkoperunoita",
-       "grams": 150,
-       "kcal100": 130,
-       "protein100": 2.5,
-       "estimated": false,
-       "fat100": 4,
-       "carbs100": 19.5,
-       "salt100": 0.6
-      },
-      {
-       "name": "Paahdettua porkkanaa",
-       "grams": 100,
-       "kcal100": 60,
-       "protein100": 0.7,
-       "estimated": false,
-       "fat100": 2.8,
-       "carbs100": 7.5,
-       "salt100": 0.9
-      }
-     ],
-     "kcal": 954,
-     "protein": 49,
-     "estimated": false,
-     "fat": 53.8,
-     "fatPartial": false,
-     "carbs": 65.7,
-     "carbsPartial": false,
-     "salt": 4.7,
-     "saltPartial": false,
-     "restaurant": "Rentukka",
-     "operator": "Semma",
-     "campus": "Muut",
-     "line": "Paistopiste",
-     "hours": "",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Punajuuri falafelpihvejä",
-       "grams": 220,
-       "kcal100": 264,
-       "protein100": 6.7,
-       "estimated": false,
-       "fat100": 16,
-       "carbs100": 22.3,
-       "salt100": 1.2
-      },
-      {
-       "name": "Sambal Oelek -gurttia",
-       "grams": 50,
-       "kcal100": 80,
-       "protein100": 1.3,
-       "estimated": false,
-       "fat100": 3.9,
-       "carbs100": 7.6,
-       "salt100": 0.6
-      },
-      {
-       "name": "Paahdettua perunaa",
-       "grams": 150,
-       "kcal100": 100,
-       "protein100": 2,
-       "estimated": false,
-       "fat100": 1.5,
-       "carbs100": 19.1,
-       "salt100": 0.4
-      }
-     ],
-     "kcal": 771,
-     "protein": 18,
-     "estimated": false,
-     "fat": 39.4,
-     "fatPartial": false,
-     "carbs": 81.5,
-     "carbsPartial": false,
-     "salt": 3.5,
-     "saltPartial": false,
-     "restaurant": "Rentukka",
-     "operator": "Semma",
-     "campus": "Muut",
-     "line": "Lounas",
-     "hours": "",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Jauhelihapyöryköitä",
-       "grams": 220,
-       "kcal100": 205,
-       "protein100": 15.2,
-       "estimated": false,
-       "fat100": 12.2,
-       "carbs100": 8.4,
-       "salt100": 1
-      },
-      {
-       "name": "Pippurikastiketta",
-       "grams": 50,
-       "kcal100": 88,
-       "protein100": 0.6,
-       "estimated": false,
-       "fat100": 7.4,
-       "carbs100": 4.7,
-       "salt100": 0.9
-      },
-      {
-       "name": "Paahdettua perunaa",
-       "grams": 150,
-       "kcal100": 100,
-       "protein100": 2,
-       "estimated": false,
-       "fat100": 1.5,
-       "carbs100": 19.1,
-       "salt100": 0.4
-      }
-     ],
-     "kcal": 645,
-     "protein": 37,
-     "estimated": false,
-     "fat": 32.8,
-     "fatPartial": false,
-     "carbs": 49.5,
-     "carbsPartial": false,
-     "salt": 3.3,
-     "saltPartial": false,
-     "restaurant": "Rentukka",
-     "operator": "Semma",
-     "campus": "Muut",
-     "line": "Lounas",
-     "hours": "",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Butter Chicken",
-       "grams": 220,
-       "kcal100": 150,
-       "protein100": 7,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Riisiä",
-       "grams": 150,
-       "kcal100": 130,
-       "protein100": 3,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 525,
-     "protein": 20,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Ilokivi",
-     "operator": "Semma",
-     "campus": "Seminaarinmäki",
-     "line": "Lounas",
-     "hours": "",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Kesäkurpitsa-halloumipihvejä",
-       "grams": 220,
-       "kcal100": 143,
-       "protein100": 8.3,
-       "estimated": false,
-       "fat100": 7.28,
-       "carbs100": 10.57,
-       "salt100": 1.3
-      },
-      {
-       "name": "Lohkoperunoita",
-       "grams": 150,
-       "kcal100": 130,
-       "protein100": 2.5,
-       "estimated": false,
-       "fat100": 4.0,
-       "carbs100": 19.5,
-       "salt100": 0.2
-      }
-     ],
-     "kcal": 510,
-     "protein": 22,
-     "estimated": false,
-     "fat": 22.0,
-     "fatPartial": false,
-     "carbs": 52.5,
-     "carbsPartial": false,
-     "salt": 3.2,
-     "saltPartial": false,
-     "restaurant": "Nova",
-     "operator": "Sodexo",
-     "campus": "Sairaala Nova",
-     "line": "Kotiruoka",
-     "hours": "",
-     "price": "3,10 €",
-     "title": "Kesäkurpitsa-halloumipihvejä, lohkoperunoita",
-     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
-     "source": "sodexo"
-    },
-    {
-     "components": [
-      {
-       "name": "Dahl - intialaista linssipataa",
-       "grams": 220,
-       "kcal100": 130,
-       "protein100": 9,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Riisiä",
-       "grams": 150,
-       "kcal100": 130,
-       "protein100": 3,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 481,
-     "protein": 24,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Ilokivi",
-     "operator": "Semma",
-     "campus": "Seminaarinmäki",
-     "line": "Lounas",
-     "hours": "",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Butter Chicken (maidoton)",
-       "grams": 320,
-       "kcal100": 150,
-       "protein100": 7,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 480,
-     "protein": 22,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Ilokivi",
-     "operator": "Semma",
-     "campus": "Seminaarinmäki",
-     "line": "Maidoton lounas 1",
-     "hours": "",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Kermainen lohikeitto",
-       "grams": 350,
-       "kcal100": 60,
-       "protein100": 3,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 210,
-     "protein": 10,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Nova",
-     "operator": "Sodexo",
-     "campus": "Sairaala Nova",
-     "line": "Keitto",
-     "hours": "",
-     "price": "3,10 €",
-     "title": "Kermainen lohikeitto",
-     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
-     "source": "sodexo"
-    }
-   ]
-  },
   {
    "date": "2026-12-14",
    "weekday": "Maanantai",
@@ -416,6 +60,129 @@
     {
      "components": [
       {
+       "name": "Tex Mex maustettuja kasvispyöryköitä",
+       "grams": 320,
+       "kcal100": 261,
+       "protein100": 12.3,
+       "estimated": false,
+       "fat100": 16.4,
+       "carbs100": 15.4,
+       "salt100": 1
+      },
+      {
+       "name": "Chilimajoneesia",
+       "grams": 50,
+       "kcal100": 264,
+       "protein100": 0.4,
+       "estimated": false,
+       "fat100": 18.3,
+       "carbs100": 8.3,
+       "salt100": 1.1
+      }
+     ],
+     "kcal": 967,
+     "protein": 40,
+     "estimated": false,
+     "fat": 61.6,
+     "fatPartial": false,
+     "carbs": 53.4,
+     "carbsPartial": false,
+     "salt": 3.8,
+     "saltPartial": false,
+     "restaurant": "Tilia",
+     "operator": "Semma",
+     "campus": "Seminaarinmäki",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-tilia/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Jauhelihalasagnettea",
+       "grams": 470,
+       "kcal100": 150,
+       "protein100": 8,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Pyydä gluteeniton henkilökunnalta",
+       "grams": 100,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 855,
+     "protein": 45,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Twist",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/twist/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Jauhelihalasagnettea",
+       "grams": 470,
+       "kcal100": 150,
+       "protein100": 8,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Pyydä gluteeniton henkilökunnalta",
+       "grams": 100,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 855,
+     "protein": 45,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Curve",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/curve/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
        "name": "Punajuurikroketteja",
        "grams": 320,
        "kcal100": 193,
@@ -457,64 +224,53 @@
     {
      "components": [
       {
-       "name": "Jauhelihalasagnettea",
-       "grams": 470,
-       "kcal100": 150,
-       "protein100": 8,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 705,
-     "protein": 38,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Curve",
-     "operator": "Juvenes",
-     "campus": "JAMK",
-     "line": "Lounas",
-     "hours": "",
-     "price": "",
-     "url": "https://juvenes.fi/curve/",
-     "source": "jamix"
-    },
-    {
-     "components": [
+       "name": "Rapeat kalapalat",
+       "grams": 220,
+       "kcal100": 242,
+       "protein100": 11.8,
+       "estimated": false,
+       "fat100": 10.8,
+       "carbs100": 24,
+       "salt100": 0.7
+      },
       {
-       "name": "Jauhelihalasagnettea",
-       "grams": 470,
-       "kcal100": 150,
-       "protein100": 8,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
+       "name": "Tartarjogurttia",
+       "grams": 50,
+       "kcal100": 90,
+       "protein100": 3.2,
+       "estimated": false,
+       "fat100": 3.9,
+       "carbs100": 8.4,
+       "salt100": 0.8
+      },
+      {
+       "name": "Perunamuusia",
+       "grams": 150,
+       "kcal100": 85,
+       "protein100": 1.6,
+       "estimated": false,
+       "fat100": 1.9,
+       "carbs100": 15.1,
+       "salt100": 0.3
       }
      ],
      "kcal": 705,
-     "protein": 38,
-     "estimated": true,
-     "fat": null,
+     "protein": 30,
+     "estimated": false,
+     "fat": 28.6,
      "fatPartial": false,
-     "carbs": null,
+     "carbs": 79.7,
      "carbsPartial": false,
-     "salt": null,
+     "salt": 2.4,
      "saltPartial": false,
-     "restaurant": "Twist",
-     "operator": "Juvenes",
-     "campus": "JAMK",
+     "restaurant": "Tilia",
+     "operator": "Semma",
+     "campus": "Seminaarinmäki",
      "line": "Lounas",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/twist/",
-     "source": "jamix"
+     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-tilia/",
+     "source": "semma"
     },
     {
      "components": [
@@ -591,6 +347,57 @@
     {
      "components": [
       {
+       "name": "Broilernakkeja",
+       "grams": 150,
+       "kcal100": 230,
+       "protein100": 9,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Aiolia",
+       "grams": 30,
+       "kcal100": 350,
+       "protein100": 1,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Paahdettuja perunoita",
+       "grams": 170,
+       "kcal100": 130,
+       "protein100": 2,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 671,
+     "protein": 17,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Cube",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "My Choice",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/cube/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
        "name": "Porkkana-kvinoapyöryköitä",
        "grams": 320,
        "kcal100": 192,
@@ -624,7 +431,7 @@
      "operator": "Semma",
      "campus": "Ylistönrinne",
      "line": "Lounas",
-     "hours": "10:30–14:30",
+     "hours": "10:30–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
      "source": "semma"
@@ -665,7 +472,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
@@ -706,41 +513,10 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Gluteeniton lounas 1",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Kasvispyttipannua",
-       "grams": 400,
-       "kcal100": 150,
-       "protein100": 7,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 600,
-     "protein": 28,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Curve",
-     "operator": "Juvenes",
-     "campus": "JAMK",
-     "line": "Kasvislounas",
-     "hours": "",
-     "price": "",
-     "url": "https://juvenes.fi/curve/",
-     "source": "jamix"
     },
     {
      "components": [
@@ -776,7 +552,38 @@
     {
      "components": [
       {
-       "name": "Tandoorikanaa (kookoksella)",
+       "name": "Kasvispyttipannua",
+       "grams": 400,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 600,
+     "protein": 28,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Curve",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Kasvislounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/curve/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Tandoorikanaa",
        "grams": 220,
        "kcal100": 170,
        "protein100": 18,
@@ -809,9 +616,71 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Juustoista broilerkiusausta",
+       "grams": 400,
+       "kcal100": 140,
+       "protein100": 6,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 560,
+     "protein": 24,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Cube",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/cube/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Kiovalaista broileria",
+       "grams": 320,
+       "kcal100": 170,
+       "protein100": 18,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 544,
+     "protein": 58,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Uno",
+     "operator": "Semma",
+     "campus": "Ruusupuisto",
+     "line": "Paistopistelounas linjasta",
+     "hours": "10:30–14:00",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/ruusupuisto/ravintola-uno/",
      "source": "semma"
     },
     {
@@ -860,7 +729,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
@@ -911,7 +780,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
@@ -952,9 +821,71 @@
      "operator": "Semma",
      "campus": "Muut",
      "line": "Lounas",
-     "hours": "11:00–19:00",
+     "hours": "11:00–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Rapeat kalapalat A, L, M, G, ILM,*",
+       "grams": 320,
+       "kcal100": 150,
+       "protein100": 14,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 480,
+     "protein": 45,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Rentukka",
+     "operator": "Semma",
+     "campus": "Muut",
+     "line": "Lounas",
+     "hours": "11:00–15:00",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Puna-ahventa kermakastikkeessa",
+       "grams": 320,
+       "kcal100": 150,
+       "protein100": 14,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 480,
+     "protein": 45,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Ylistö",
+     "operator": "Semma",
+     "campus": "Ylistönrinne",
+     "line": "Paistopistelounas linjasta",
+     "hours": "10:30–14:00",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
      "source": "semma"
     },
     {
@@ -1002,9 +933,60 @@
     {
      "components": [
       {
-       "name": "Broilerikiusausta A, L, G",
+       "name": "Kinkku-juustokastiketta",
        "grams": 320,
-       "kcal100": 140,
+       "kcal100": 93,
+       "protein100": 5.6,
+       "estimated": false,
+       "fat100": 5.6,
+       "carbs100": 4.4,
+       "salt100": 0.7
+      },
+      {
+       "name": "Pennepastaa",
+       "grams": 100,
+       "kcal100": 151,
+       "protein100": 4.9,
+       "estimated": false,
+       "fat100": 1.5,
+       "carbs100": 29,
+       "salt100": 0
+      }
+     ],
+     "kcal": 449,
+     "protein": 23,
+     "estimated": false,
+     "fat": 19.4,
+     "fatPartial": false,
+     "carbs": 43.1,
+     "carbsPartial": false,
+     "salt": 2.2,
+     "saltPartial": false,
+     "restaurant": "Lozzi",
+     "operator": "Semma",
+     "campus": "Seminaarinmäki",
+     "line": "Lounas",
+     "hours": "10:30–14:00",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-lozzi/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Kasvisbolognesea",
+       "grams": 250,
+       "kcal100": 120,
+       "protein100": 6,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Pennepastaa",
+       "grams": 80,
+       "kcal100": 160,
        "protein100": 6,
        "estimated": true,
        "fat100": null,
@@ -1012,7 +994,38 @@
        "salt100": null
       }
      ],
-     "kcal": 448,
+     "kcal": 428,
+     "protein": 20,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Cube",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Kasvislounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/cube/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Savutofu Caesar salaattia",
+       "grams": 320,
+       "kcal100": 120,
+       "protein100": 6,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 384,
      "protein": 19,
      "estimated": true,
      "fat": null,
@@ -1021,75 +1034,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Rentukka",
-     "operator": "Semma",
-     "campus": "Muut",
-     "line": "Lounas",
-     "hours": "11:00–19:00",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Kebab valkosipuliperunoilla",
-       "grams": 320,
-       "kcal100": 126,
-       "protein100": 6,
-       "estimated": false,
-       "fat100": 6.3,
-       "carbs100": 10.5,
-       "salt100": 0.9
-      }
-     ],
-     "kcal": 403,
-     "protein": 19,
-     "estimated": false,
-     "fat": 20.2,
-     "fatPartial": false,
-     "carbs": 33.6,
-     "carbsPartial": false,
-     "salt": 2.9,
-     "saltPartial": false,
-     "restaurant": "Ylistö",
-     "operator": "Semma",
-     "campus": "Ylistönrinne",
-     "line": "Paistopistelounas linjasta",
-     "hours": "10:30–14:30",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Kinkku-juustopastavuokaa (tarkista tuoteseloste ravintolassa)",
-       "grams": 320,
-       "kcal100": 93,
-       "protein100": 5.6,
-       "estimated": false,
-       "fat100": 5.6,
-       "carbs100": 4.4,
-       "salt100": 0.7
-      }
-     ],
-     "kcal": 298,
-     "protein": 18,
-     "estimated": false,
-     "fat": 17.9,
-     "fatPartial": false,
-     "carbs": 14.1,
-     "carbsPartial": false,
-     "salt": 2.2,
-     "saltPartial": false,
-     "restaurant": "Lozzi",
+     "restaurant": "Belvedere",
      "operator": "Semma",
      "campus": "Seminaarinmäki",
-     "line": "Lounas",
-     "hours": "10:30–15:00",
+     "line": "Salaattilounas",
+     "hours": "",
      "price": "",
-     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-lozzi/",
+     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/kahvila-belvedere/",
      "source": "semma"
     },
     {
@@ -1192,7 +1143,7 @@
      "operator": "Semma",
      "campus": "Ylistönrinne",
      "line": "Lounas",
-     "hours": "10:30–14:30",
+     "hours": "10:30–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
      "source": "semma"
@@ -1223,7 +1174,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:30–15:00",
+     "hours": "10:30–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-lozzi/",
      "source": "semma"
@@ -1320,6 +1271,37 @@
      "price": "",
      "url": "https://juvenes.fi/curve/",
      "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Opiskelijan iltaruoka Cafe Curvessa klo 14-16",
+       "grams": 10,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 15,
+     "protein": 1,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Twist",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Info!",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/twist/",
+     "source": "jamix"
     }
    ]
   },
@@ -1415,7 +1397,7 @@
      "operator": "Semma",
      "campus": "Ylistönrinne",
      "line": "Paistopistelounas linjasta",
-     "hours": "10:30–14:30",
+     "hours": "10:30–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
      "source": "semma"
@@ -1466,10 +1448,51 @@
      "operator": "Semma",
      "campus": "Muut",
      "line": "Paistopiste",
-     "hours": "11:00–19:00",
+     "hours": "11:00–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
      "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Chili-jättipapu-kasvispataa",
+       "grams": 381,
+       "kcal100": 130,
+       "protein100": 9,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Kaura-riisiä",
+       "grams": 208,
+       "kcal100": 130,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 766,
+     "protein": 41,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Cube",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Kasvislounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/cube/",
+     "source": "jamix"
     },
     {
      "components": [
@@ -1605,13 +1628,13 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Curve",
+     "restaurant": "Twist",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "Lounas",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/curve/",
+     "url": "https://juvenes.fi/twist/",
      "source": "jamix"
     },
     {
@@ -1646,10 +1669,72 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Twist",
+     "restaurant": "Curve",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/curve/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Jauhelihalasagnea",
+       "grams": 400,
+       "kcal100": 150,
+       "protein100": 8,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 600,
+     "protein": 32,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Cube",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "My Choice",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/cube/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Bataatti-linssikiusausta",
+       "grams": 400,
+       "kcal100": 140,
+       "protein100": 6,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 560,
+     "protein": 24,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Twist",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Kasvislounas",
      "hours": "",
      "price": "",
      "url": "https://juvenes.fi/twist/",
@@ -1684,37 +1769,6 @@
      "hours": "",
      "price": "",
      "url": "https://juvenes.fi/curve/",
-     "source": "jamix"
-    },
-    {
-     "components": [
-      {
-       "name": "Bataatti-linssikiusausta",
-       "grams": 400,
-       "kcal100": 140,
-       "protein100": 6,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 560,
-     "protein": 24,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Twist",
-     "operator": "Juvenes",
-     "campus": "JAMK",
-     "line": "Kasvislounas",
-     "hours": "",
-     "price": "",
-     "url": "https://juvenes.fi/twist/",
      "source": "jamix"
     },
     {
@@ -1794,7 +1848,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
@@ -1845,50 +1899,9 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Gluteeniton lounas 2",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Broileria currykastikkeessa",
-       "grams": 220,
-       "kcal100": 124,
-       "protein100": 8.2,
-       "estimated": false,
-       "fat100": 8.7,
-       "carbs100": 3,
-       "salt100": 0.8
-      },
-      {
-       "name": "Tummaa riisiä",
-       "grams": 150,
-       "kcal100": 143,
-       "protein100": 2.9,
-       "estimated": false,
-       "fat100": 1,
-       "carbs100": 30.3,
-       "salt100": null
-      }
-     ],
-     "kcal": 487,
-     "protein": 22,
-     "estimated": false,
-     "fat": 20.6,
-     "fatPartial": false,
-     "carbs": 52.1,
-     "carbsPartial": false,
-     "salt": 1.8,
-     "saltPartial": true,
-     "restaurant": "Rentukka",
-     "operator": "Semma",
-     "campus": "Muut",
-     "line": "Lounas",
-     "hours": "11:00–19:00",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
      "source": "semma"
     },
     {
@@ -1949,9 +1962,71 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Joululounas",
-     "hours": "10:30–15:00",
+     "hours": "10:30–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-lozzi/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Perinteinen jouluateria",
+       "grams": 320,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 480,
+     "protein": 22,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Tilia",
+     "operator": "Semma",
+     "campus": "Seminaarinmäki",
+     "line": "Joululounas",
+     "hours": "",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-tilia/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Vegaaninen joululounas",
+       "grams": 320,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 480,
+     "protein": 22,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Tilia",
+     "operator": "Semma",
+     "campus": "Seminaarinmäki",
+     "line": "Joululounas",
+     "hours": "",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-tilia/",
      "source": "semma"
     },
     {
@@ -1980,9 +2055,40 @@
      "operator": "Semma",
      "campus": "Ylistönrinne",
      "line": "Lounas",
-     "hours": "10:30–14:30",
+     "hours": "10:30–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Broilerikiusaus L, G",
+       "grams": 320,
+       "kcal100": 140,
+       "protein100": 6,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 448,
+     "protein": 19,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Rentukka",
+     "operator": "Semma",
+     "campus": "Muut",
+     "line": "Lounas",
+     "hours": "11:00–15:00",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
      "source": "semma"
     },
     {
@@ -2011,7 +2117,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
@@ -2042,7 +2148,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
@@ -2073,7 +2179,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Gluteeniton lounas 1",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
@@ -2108,6 +2214,57 @@
      "price": "",
      "url": "https://www.semma.fi/ravintolat/ruusupuisto/ravintola-uno/",
      "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Kalakepukoita",
+       "grams": 120,
+       "kcal100": 150,
+       "protein100": 14,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Yrttiviipaleperunat",
+       "grams": 160,
+       "kcal100": 80,
+       "protein100": 2,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Tilli-jogurttikastiketta",
+       "grams": 80,
+       "kcal100": 120,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 404,
+     "protein": 22,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Cube",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/cube/",
+     "source": "jamix"
     },
     {
      "components": [
@@ -2154,6 +2311,37 @@
     {
      "components": [
       {
+       "name": "Savutofu Caesar salaattia",
+       "grams": 320,
+       "kcal100": 120,
+       "protein100": 6,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 384,
+     "protein": 19,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Belvedere",
+     "operator": "Semma",
+     "campus": "Seminaarinmäki",
+     "line": "Salaattilounas",
+     "hours": "",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/kahvila-belvedere/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
        "name": "Mausteista kikhernepataa ja herkkusieniä",
        "grams": 320,
        "kcal100": 51,
@@ -2187,7 +2375,7 @@
      "operator": "Semma",
      "campus": "Muut",
      "line": "Lounas",
-     "hours": "11:00–19:00",
+     "hours": "11:00–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
      "source": "semma"
@@ -2218,7 +2406,7 @@
      "operator": "Semma",
      "campus": "Ylistönrinne",
      "line": "Lounas",
-     "hours": "10:30–14:30",
+     "hours": "10:30–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
      "source": "semma"
@@ -2343,10 +2531,72 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Keittolounas",
-     "hours": "10:30–15:00",
+     "hours": "10:30–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-lozzi/",
      "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Täyteläistä kalakeittoa",
+       "grams": 350,
+       "kcal100": 48,
+       "protein100": 3.2,
+       "estimated": false,
+       "fat100": 1.4,
+       "carbs100": 5.5,
+       "salt100": 0.6
+      }
+     ],
+     "kcal": 168,
+     "protein": 11,
+     "estimated": false,
+     "fat": 4.9,
+     "fatPartial": false,
+     "carbs": 19.2,
+     "carbsPartial": false,
+     "salt": 2.1,
+     "saltPartial": false,
+     "restaurant": "Tilia",
+     "operator": "Semma",
+     "campus": "Seminaarinmäki",
+     "line": "Keitto",
+     "hours": "",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-tilia/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Opiskelijan iltaruoka Cafe Curvessa klo 13.30-16",
+       "grams": 10,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 15,
+     "protein": 1,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Twist",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Info!",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/twist/",
+     "source": "jamix"
     }
    ]
   },
@@ -2524,7 +2774,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:30–15:00",
+     "hours": "10:30–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-lozzi/",
      "source": "semma"
@@ -2575,9 +2825,40 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Jauhelihapannupizzaa ja tomaattia",
+       "grams": 320,
+       "kcal100": 209,
+       "protein100": 10.7,
+       "estimated": false,
+       "fat100": 8.5,
+       "carbs100": 21.9,
+       "salt100": 1.2
+      }
+     ],
+     "kcal": 669,
+     "protein": 34,
+     "estimated": false,
+     "fat": 27.2,
+     "fatPartial": false,
+     "carbs": 70.1,
+     "carbsPartial": false,
+     "salt": 3.8,
+     "saltPartial": false,
+     "restaurant": "Tilia",
+     "operator": "Semma",
+     "campus": "Seminaarinmäki",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-tilia/",
      "source": "semma"
     },
     {
@@ -2616,10 +2897,92 @@
      "operator": "Semma",
      "campus": "Muut",
      "line": "Lounas",
-     "hours": "11:00–19:00",
+     "hours": "11:00–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
      "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Vegaanista porkkana-pestolasagnettea",
+       "grams": 400,
+       "kcal100": 150,
+       "protein100": 8,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 600,
+     "protein": 32,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Cube",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Kasvislounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/cube/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Lihapyöryköitä",
+       "grams": 120,
+       "kcal100": 180,
+       "protein100": 15,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Herkkusienikastiketta",
+       "grams": 100,
+       "kcal100": 110,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Paahdettuja perunoita",
+       "grams": 186,
+       "kcal100": 130,
+       "protein100": 2,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 568,
+     "protein": 25,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Cube",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/cube/",
+     "source": "jamix"
     },
     {
      "components": [
@@ -2701,6 +3064,47 @@
      "hours": "",
      "price": "",
      "url": "https://juvenes.fi/twist/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Kermaista pippuripossupataa",
+       "grams": 200,
+       "kcal100": 130,
+       "protein100": 9,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Paahdettuja perunoita",
+       "grams": 170,
+       "kcal100": 130,
+       "protein100": 2,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 481,
+     "protein": 21,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Cube",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "My Choice",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/cube/",
      "source": "jamix"
     },
     {
@@ -2843,7 +3247,7 @@
      "operator": "Semma",
      "campus": "Muut",
      "line": "Lounas",
-     "hours": "11:00–19:00",
+     "hours": "11:00–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
      "source": "semma"
@@ -2884,7 +3288,7 @@
      "operator": "Semma",
      "campus": "Muut",
      "line": "Lounas",
-     "hours": "11:00–19:00",
+     "hours": "11:00–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
      "source": "semma"
@@ -2915,7 +3319,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:30–15:00",
+     "hours": "10:30–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-lozzi/",
      "source": "semma"
@@ -2987,7 +3391,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
@@ -3028,7 +3432,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
@@ -3059,9 +3463,40 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Gluteeniton lounas 1",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Savutofu Caesar salaattia",
+       "grams": 320,
+       "kcal100": 120,
+       "protein100": 6,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 384,
+     "protein": 19,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Belvedere",
+     "operator": "Semma",
+     "campus": "Seminaarinmäki",
+     "line": "Salaattilounas",
+     "hours": "",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/kahvila-belvedere/",
      "source": "semma"
     },
     {
@@ -3161,6 +3596,37 @@
     {
      "components": [
       {
+       "name": "Makean hapanta tofu-kasviswokkia - Tofua Kung Pao",
+       "grams": 320,
+       "kcal100": 74,
+       "protein100": 4.2,
+       "estimated": false,
+       "fat100": 3,
+       "carbs100": 7.5,
+       "salt100": 0.6
+      }
+     ],
+     "kcal": 237,
+     "protein": 13,
+     "estimated": false,
+     "fat": 9.6,
+     "fatPartial": false,
+     "carbs": 24.0,
+     "carbsPartial": false,
+     "salt": 1.9,
+     "saltPartial": false,
+     "restaurant": "Tilia",
+     "operator": "Semma",
+     "campus": "Seminaarinmäki",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-tilia/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
        "name": "Kirjolohi-seitikeittoa",
        "grams": 350,
        "kcal100": 67,
@@ -3184,7 +3650,7 @@
      "operator": "Semma",
      "campus": "Muut",
      "line": "Keittolounas",
-     "hours": "11:00–19:00",
+     "hours": "11:00–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
      "source": "semma"
@@ -3215,7 +3681,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
@@ -3246,7 +3712,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Maidoton lounas 1",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
@@ -3313,6 +3779,37 @@
      "title": "Mustajuurisosekeitto",
      "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
      "source": "sodexo"
+    },
+    {
+     "components": [
+      {
+       "name": "Opiskelijan iltaruoka Cafe Curvessa klo 13.30-16",
+       "grams": 10,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 15,
+     "protein": 1,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Twist",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Info!",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/twist/",
+     "source": "jamix"
     }
    ]
   },
@@ -3365,7 +3862,7 @@
      "restaurant": "Lozzi",
      "operator": "Semma",
      "campus": "Seminaarinmäki",
-     "line": "From the table (klo 10.30-16)",
+     "line": "From the table",
      "hours": "10:30–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-lozzi/",
@@ -3447,6 +3944,88 @@
     {
      "components": [
       {
+       "name": "Tonnikalapastapaistos",
+       "grams": 495,
+       "kcal100": 140,
+       "protein100": 6,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Pyydä gluteeniton henkilökunnalta",
+       "grams": 100,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 843,
+     "protein": 37,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Curve",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/curve/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Tonnikalapastapaistos",
+       "grams": 495,
+       "kcal100": 140,
+       "protein100": 6,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Pyydä gluteeniton henkilökunnalta",
+       "grams": 100,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 843,
+     "protein": 37,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Twist",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/twist/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
        "name": "Tomaatti-mozzarella-pesto pizzaa",
        "grams": 320,
        "kcal100": 230,
@@ -3470,7 +4049,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
@@ -3501,7 +4080,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
@@ -3532,72 +4111,10 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Gluteeniton lounas 1",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Tonnikalapastapaistos",
-       "grams": 495,
-       "kcal100": 140,
-       "protein100": 6,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 693,
-     "protein": 30,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Curve",
-     "operator": "Juvenes",
-     "campus": "JAMK",
-     "line": "Lounas",
-     "hours": "",
-     "price": "",
-     "url": "https://juvenes.fi/curve/",
-     "source": "jamix"
-    },
-    {
-     "components": [
-      {
-       "name": "Tonnikalapastapaistos",
-       "grams": 495,
-       "kcal100": 140,
-       "protein100": 6,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 693,
-     "protein": 30,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Twist",
-     "operator": "Juvenes",
-     "campus": "JAMK",
-     "line": "Lounas",
-     "hours": "",
-     "price": "",
-     "url": "https://juvenes.fi/twist/",
-     "source": "jamix"
     },
     {
      "components": [
@@ -3666,7 +4183,7 @@
      "operator": "Semma",
      "campus": "Ylistönrinne",
      "line": "Paistopistelounas linjasta",
-     "hours": "10:30–14:30",
+     "hours": "10:30–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
      "source": "semma"
@@ -3707,10 +4224,41 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Kermaista pyttipannua",
+       "grams": 400,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 600,
+     "protein": 28,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Cube",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/cube/",
+     "source": "jamix"
     },
     {
      "components": [
@@ -3850,10 +4398,51 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Salsakanaa",
+       "grams": 218,
+       "kcal100": 170,
+       "protein100": 18,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Riisiä",
+       "grams": 150,
+       "kcal100": 130,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 566,
+     "protein": 44,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Cube",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "My Choice",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/cube/",
+     "source": "jamix"
     },
     {
      "components": [
@@ -3891,10 +4480,61 @@
      "operator": "Semma",
      "campus": "Muut",
      "line": "Lounas",
-     "hours": "11:00–19:00",
+     "hours": "11:00–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
      "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Kasviskepukoita",
+       "grams": 120,
+       "kcal100": 120,
+       "protein100": 6,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Valkosipulikermaviili",
+       "grams": 50,
+       "kcal100": 120,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Paahdettuja paprikaperunoita",
+       "grams": 187,
+       "kcal100": 130,
+       "protein100": 2,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 447,
+     "protein": 12,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Cube",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Kasvislounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/cube/",
+     "source": "jamix"
     },
     {
      "components": [
@@ -3932,9 +4572,40 @@
      "operator": "Semma",
      "campus": "Muut",
      "line": "Lounas",
-     "hours": "11:00–19:00",
+     "hours": "11:00–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Savutofu Caesar salaattia",
+       "grams": 320,
+       "kcal100": 120,
+       "protein100": 6,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 384,
+     "protein": 19,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Belvedere",
+     "operator": "Semma",
+     "campus": "Seminaarinmäki",
+     "line": "Salaattilounas",
+     "hours": "",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/kahvila-belvedere/",
      "source": "semma"
     },
     {
@@ -4076,6 +4747,68 @@
     {
      "components": [
       {
+       "name": "Tomaattista vuohenjuustolasagnettea",
+       "grams": 320,
+       "kcal100": 98,
+       "protein100": 3.8,
+       "estimated": false,
+       "fat100": 2.3,
+       "carbs100": 14.4,
+       "salt100": 0.7
+      }
+     ],
+     "kcal": 314,
+     "protein": 12,
+     "estimated": false,
+     "fat": 7.4,
+     "fatPartial": false,
+     "carbs": 46.1,
+     "carbsPartial": false,
+     "salt": 2.2,
+     "saltPartial": false,
+     "restaurant": "Tilia",
+     "operator": "Semma",
+     "campus": "Seminaarinmäki",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-tilia/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Broileria vihreässä currykastikkeessa - Green Curry",
+       "grams": 320,
+       "kcal100": 98,
+       "protein100": 5.7,
+       "estimated": false,
+       "fat100": 6.8,
+       "carbs100": 3.6,
+       "salt100": 0.8
+      }
+     ],
+     "kcal": 314,
+     "protein": 18,
+     "estimated": false,
+     "fat": 21.8,
+     "fatPartial": false,
+     "carbs": 11.5,
+     "carbsPartial": false,
+     "salt": 2.6,
+     "saltPartial": false,
+     "restaurant": "Tilia",
+     "operator": "Semma",
+     "campus": "Seminaarinmäki",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-tilia/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
        "name": "Tofu Matar Paneer",
        "grams": 320,
        "kcal100": 96,
@@ -4130,7 +4863,7 @@
      "operator": "Semma",
      "campus": "Muut",
      "line": "Keittolounas",
-     "hours": "11:00–19:00",
+     "hours": "11:00–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
      "source": "semma"
@@ -4161,7 +4894,7 @@
      "operator": "Semma",
      "campus": "Ylistönrinne",
      "line": "Lounas",
-     "hours": "10:30–14:30",
+     "hours": "10:30–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
      "source": "semma"
@@ -4192,7 +4925,7 @@
      "operator": "Semma",
      "campus": "Ylistönrinne",
      "line": "Lounas",
-     "hours": "10:30–14:30",
+     "hours": "10:30–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
      "source": "semma"
@@ -4258,6 +4991,37 @@
      "hours": "",
      "price": "",
      "url": "https://juvenes.fi/curve/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Opiskelijan iltaruoka Cafe Curvessa klo 13.30-16",
+       "grams": 10,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 15,
+     "protein": 1,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Twist",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Info!",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/twist/",
      "source": "jamix"
     }
    ]
@@ -4405,7 +5169,7 @@
      "operator": "Semma",
      "campus": "Muut",
      "line": "Lounas",
-     "hours": "11:00–19:00",
+     "hours": "11:00–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
      "source": "semma"
@@ -4446,7 +5210,7 @@
      "operator": "Semma",
      "campus": "Ylistönrinne",
      "line": "Lounas",
-     "hours": "10:30–14:00",
+     "hours": "10:30–13:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
      "source": "semma"
@@ -4578,6 +5342,128 @@
     {
      "components": [
       {
+       "name": "Bataatti-juurespihvi",
+       "grams": 124,
+       "kcal100": 180,
+       "protein100": 15,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Rakuuna-kermaviilikastiketta",
+       "grams": 30,
+       "kcal100": 120,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Paahdettuja perunoita",
+       "grams": 190,
+       "kcal100": 130,
+       "protein100": 2,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Pyydä vegaaninen henkilökunnalta",
+       "grams": 100,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 656,
+     "protein": 30,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Twist",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Kasvislounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/twist/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Bataatti-juurespihvi",
+       "grams": 124,
+       "kcal100": 180,
+       "protein100": 15,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Rakuuna-kermaviilikastiketta",
+       "grams": 30,
+       "kcal100": 120,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Paahdettuja perunoita",
+       "grams": 190,
+       "kcal100": 130,
+       "protein100": 2,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Pyydä vegaaninen henkilökunnalta",
+       "grams": 100,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 656,
+     "protein": 30,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Curve",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Kasvislounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/curve/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
        "name": "Lammaspihvejä",
        "grams": 220,
        "kcal100": 180,
@@ -4621,7 +5507,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
@@ -4680,6 +5566,47 @@
     {
      "components": [
       {
+       "name": "Meidän keittiön Lindströminpihvejä",
+       "grams": 220,
+       "kcal100": 219,
+       "protein100": 15.7,
+       "estimated": false,
+       "fat100": 13,
+       "carbs100": 9.5,
+       "salt100": 1.2
+      },
+      {
+       "name": "Perunamuusia",
+       "grams": 150,
+       "kcal100": 85,
+       "protein100": 1.6,
+       "estimated": false,
+       "fat100": 1.9,
+       "carbs100": 15.1,
+       "salt100": 0.3
+      }
+     ],
+     "kcal": 609,
+     "protein": 37,
+     "estimated": false,
+     "fat": 31.5,
+     "fatPartial": false,
+     "carbs": 43.5,
+     "carbsPartial": false,
+     "salt": 3.1,
+     "saltPartial": false,
+     "restaurant": "Tilia",
+     "operator": "Semma",
+     "campus": "Seminaarinmäki",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-tilia/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
        "name": "Minilihapullia",
        "grams": 320,
        "kcal100": 180,
@@ -4713,51 +5640,10 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Gluteeniton lounas 1",
-     "hours": "10:45–16:00",
+     "hours": "10:45–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Carbonarakastiketta",
-       "grams": 300,
-       "kcal100": 110,
-       "protein100": 3,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Spagettia",
-       "grams": 150,
-       "kcal100": 160,
-       "protein100": 6,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 570,
-     "protein": 18,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Curve",
-     "operator": "Juvenes",
-     "campus": "JAMK",
-     "line": "Lounas",
-     "hours": "",
-     "price": "",
-     "url": "https://juvenes.fi/curve/",
-     "source": "jamix"
     },
     {
      "components": [
@@ -4798,6 +5684,47 @@
      "hours": "",
      "price": "",
      "url": "https://juvenes.fi/twist/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Carbonarakastiketta",
+       "grams": 300,
+       "kcal100": 110,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Spagettia",
+       "grams": 150,
+       "kcal100": 160,
+       "protein100": 6,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 570,
+     "protein": 18,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Curve",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/curve/",
      "source": "jamix"
     },
     {
@@ -4856,7 +5783,7 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
@@ -4897,9 +5824,50 @@
      "operator": "Semma",
      "campus": "Seminaarinmäki",
      "line": "Lounas",
-     "hours": "10:45–16:00",
+     "hours": "10:45–14:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Porkkanaohukaisia",
+       "grams": 220,
+       "kcal100": 186,
+       "protein100": 5.3,
+       "estimated": false,
+       "fat100": 7.8,
+       "carbs100": 23,
+       "salt100": 0.9
+      },
+      {
+       "name": "Perunamuusia",
+       "grams": 150,
+       "kcal100": 85,
+       "protein100": 1.6,
+       "estimated": false,
+       "fat100": 1.9,
+       "carbs100": 15.1,
+       "salt100": 0.3
+      }
+     ],
+     "kcal": 537,
+     "protein": 14,
+     "estimated": false,
+     "fat": 20.0,
+     "fatPartial": false,
+     "carbs": 73.2,
+     "carbsPartial": false,
+     "salt": 2.4,
+     "saltPartial": false,
+     "restaurant": "Tilia",
+     "operator": "Semma",
+     "campus": "Seminaarinmäki",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ravintola-tilia/",
      "source": "semma"
     },
     {
@@ -4938,7 +5906,7 @@
      "operator": "Semma",
      "campus": "Ylistönrinne",
      "line": "Lounas",
-     "hours": "10:30–14:00",
+     "hours": "10:30–13:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
      "source": "semma"
@@ -4946,38 +5914,18 @@
     {
      "components": [
       {
-       "name": "Bataatti-juurespihvi",
-       "grams": 124,
-       "kcal100": 180,
-       "protein100": 15,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Rakuuna-kermaviilikastiketta",
-       "grams": 30,
-       "kcal100": 120,
-       "protein100": 3,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Paahdettuja perunoita",
-       "grams": 190,
-       "kcal100": 130,
-       "protein100": 2,
+       "name": "HYVÄÄ JOULUA!",
+       "grams": 320,
+       "kcal100": 150,
+       "protein100": 7,
        "estimated": true,
        "fat100": null,
        "carbs100": null,
        "salt100": null
       }
      ],
-     "kcal": 506,
-     "protein": 23,
+     "kcal": 480,
+     "protein": 22,
      "estimated": true,
      "fat": null,
      "fatPartial": false,
@@ -4985,50 +5933,30 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Curve",
+     "restaurant": "Cube",
      "operator": "Juvenes",
      "campus": "JAMK",
      "line": "Kasvislounas",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/curve/",
+     "url": "https://juvenes.fi/cube/",
      "source": "jamix"
     },
     {
      "components": [
       {
-       "name": "Bataatti-juurespihvi",
-       "grams": 124,
-       "kcal100": 180,
-       "protein100": 15,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Rakuuna-kermaviilikastiketta",
-       "grams": 30,
-       "kcal100": 120,
-       "protein100": 3,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Paahdettuja perunoita",
-       "grams": 190,
-       "kcal100": 130,
-       "protein100": 2,
+       "name": "HYVÄÄ JOULUA!",
+       "grams": 320,
+       "kcal100": 150,
+       "protein100": 7,
        "estimated": true,
        "fat100": null,
        "carbs100": null,
        "salt100": null
       }
      ],
-     "kcal": 506,
-     "protein": 23,
+     "kcal": 480,
+     "protein": 22,
      "estimated": true,
      "fat": null,
      "fatPartial": false,
@@ -5036,13 +5964,44 @@
      "carbsPartial": false,
      "salt": null,
      "saltPartial": false,
-     "restaurant": "Twist",
+     "restaurant": "Cube",
      "operator": "Juvenes",
      "campus": "JAMK",
-     "line": "Kasvislounas",
+     "line": "Lounas",
      "hours": "",
      "price": "",
-     "url": "https://juvenes.fi/twist/",
+     "url": "https://juvenes.fi/cube/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "HYVÄÄ JOULUA!",
+       "grams": 320,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 480,
+     "protein": 22,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Cube",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "My Choice",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/cube/",
      "source": "jamix"
     },
     {
@@ -5090,6 +6049,37 @@
     {
      "components": [
       {
+       "name": "Savutofu Caesar salaattia",
+       "grams": 320,
+       "kcal100": 120,
+       "protein100": 6,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 384,
+     "protein": 19,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Belvedere",
+     "operator": "Semma",
+     "campus": "Seminaarinmäki",
+     "line": "Salaattilounas",
+     "hours": "",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/kahvila-belvedere/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
        "name": "Mausteista kasvispataa",
        "grams": 220,
        "kcal100": 72,
@@ -5123,7 +6113,7 @@
      "operator": "Semma",
      "campus": "Muut",
      "line": "Lounas",
-     "hours": "11:00–19:00",
+     "hours": "11:00–15:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
      "source": "semma"
@@ -5221,6 +6211,37 @@
      "price": "",
      "url": "https://juvenes.fi/curve/",
      "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Opiskelijan iltaruoka Cafe Curvessa klo 13.30-16",
+       "grams": 10,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 15,
+     "protein": 1,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Twist",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Info!",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/twist/",
+     "source": "jamix"
     }
    ]
   },
@@ -5267,6 +6288,96 @@
      "hours": "",
      "price": "3,10 €",
      "title": "Kikherne kasviskorma ja villiriisi",
+     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
+     "source": "sodexo"
+    },
+    {
+     "components": [
+      {
+       "name": "Kermainen lohikeitto",
+       "grams": 350,
+       "kcal100": 60,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 210,
+     "protein": 10,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Nova",
+     "operator": "Sodexo",
+     "campus": "Sairaala Nova",
+     "line": "Keitto",
+     "hours": "",
+     "price": "3,10 €",
+     "title": "Kermainen lohikeitto",
+     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
+     "source": "sodexo"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Sunnuntai",
+   "meals": [
+    {
+     "components": [
+      {
+       "name": "Kukkakaaliwingsejä",
+       "grams": 220,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "paahdettua perunaa",
+       "grams": 150,
+       "kcal100": 130,
+       "protein100": 2,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "aiolia",
+       "grams": 50,
+       "kcal100": 350,
+       "protein100": 1,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 700,
+     "protein": 19,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Nova",
+     "operator": "Sodexo",
+     "campus": "Sairaala Nova",
+     "line": "Kotiruoka",
+     "hours": "",
+     "price": "3,10 €",
+     "title": "Kukkakaaliwingsejä, paahdettua perunaa, aiolia",
      "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
      "source": "sodexo"
     },
