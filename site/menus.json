@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T11:40+02:00",
+ "generated": "2026-12-17T17:17+02:00",
  "days": [
   {
    "date": "2026-12-17",
@@ -712,37 +712,6 @@
      "price": "",
      "url": "https://juvenes.fi/cube/",
      "source": "jamix"
-    },
-    {
-     "components": [
-      {
-       "name": "Kasvistortilloja",
-       "grams": 320,
-       "kcal100": 120,
-       "protein100": 6,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 384,
-     "protein": 19,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Ilokivi",
-     "operator": "Semma",
-     "campus": "Seminaarinmäki",
-     "line": "Lounas",
-     "hours": "10:45–15:00",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
-     "source": "semma"
     },
     {
      "components": [
