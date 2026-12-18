@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T11:27+02:00",
+ "generated": "2026-12-18T17:13+02:00",
  "days": [
   {
    "date": "2026-12-18",
@@ -146,47 +146,6 @@
      "hours": "10:30–13:00",
      "price": "",
      "url": "https://www.semma.fi/ravintolat/ylistonrinne/ravintola-ylisto/",
-     "source": "semma"
-    },
-    {
-     "components": [
-      {
-       "name": "Tomaatti-mozzarella-pesto pizzaa",
-       "grams": 320,
-       "kcal100": 230,
-       "protein100": 10,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "Tomaatti-mozzarella-pesto pizzaa (vegaanisena)",
-       "grams": 25,
-       "kcal100": 230,
-       "protein100": 10,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 794,
-     "protein": 34,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Ilokivi",
-     "operator": "Semma",
-     "campus": "Seminaarinmäki",
-     "line": "Lounas",
-     "hours": "10:45–14:00",
-     "price": "",
-     "url": "https://www.semma.fi/ravintolat/seminaarinmaki/ilokivi/",
      "source": "semma"
     },
     {
@@ -438,7 +397,7 @@
     {
      "components": [
       {
-       "name": "Lammaspihvejä",
+       "name": "Jauhelihapuikkoja",
        "grams": 220,
        "kcal100": 180,
        "protein100": 15,
