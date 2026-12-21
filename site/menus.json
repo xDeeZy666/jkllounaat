@@ -1,96 +1,6 @@
 {
- "generated": "2026-12-20T11:15+02:00",
+ "generated": "2026-12-21T12:25+02:00",
  "days": [
-  {
-   "date": "2026-12-20",
-   "weekday": "Sunnuntai",
-   "meals": [
-    {
-     "components": [
-      {
-       "name": "Kukkakaaliwingsejä",
-       "grams": 220,
-       "kcal100": 150,
-       "protein100": 7,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "paahdettua perunaa",
-       "grams": 150,
-       "kcal100": 130,
-       "protein100": 2,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "aiolia",
-       "grams": 50,
-       "kcal100": 350,
-       "protein100": 1,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 700,
-     "protein": 19,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Nova",
-     "operator": "Sodexo",
-     "campus": "Sairaala Nova",
-     "line": "Kotiruoka",
-     "hours": "",
-     "price": "3,10 €",
-     "title": "Kukkakaaliwingsejä, paahdettua perunaa ja aiolia",
-     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
-     "source": "sodexo"
-    },
-    {
-     "components": [
-      {
-       "name": "Kermainen lohikeitto",
-       "grams": 350,
-       "kcal100": 60,
-       "protein100": 3,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 210,
-     "protein": 10,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Nova",
-     "operator": "Sodexo",
-     "campus": "Sairaala Nova",
-     "line": "Keitto",
-     "hours": "",
-     "price": "3,10 €",
-     "title": "Kermainen lohikeitto",
-     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
-     "source": "sodexo"
-    }
-   ]
-  },
   {
    "date": "2026-12-21",
    "weekday": "Maanantai",
@@ -160,6 +70,57 @@
     {
      "components": [
       {
+       "name": "Tex Mex maustettuja kasvispyöryköitä",
+       "grams": 220,
+       "kcal100": 261,
+       "protein100": 12.3,
+       "estimated": false,
+       "fat100": 16.4,
+       "carbs100": 15.4,
+       "salt100": 1
+      },
+      {
+       "name": "Avokadomajoneesia",
+       "grams": 50,
+       "kcal100": 276,
+       "protein100": 0.7,
+       "estimated": false,
+       "fat100": 21.6,
+       "carbs100": 7.4,
+       "salt100": 0.8
+      },
+      {
+       "name": "Tummaa riisiä",
+       "grams": 150,
+       "kcal100": 143,
+       "protein100": 2.9,
+       "estimated": false,
+       "fat100": 1,
+       "carbs100": 30.3,
+       "salt100": null
+      }
+     ],
+     "kcal": 927,
+     "protein": 32,
+     "estimated": false,
+     "fat": 48.4,
+     "fatPartial": false,
+     "carbs": 83.0,
+     "carbsPartial": false,
+     "salt": 2.6,
+     "saltPartial": true,
+     "restaurant": "Rentukka",
+     "operator": "Semma",
+     "campus": "Muut",
+     "line": "Lounas",
+     "hours": "11:00–15:00",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
        "name": "Kalapuikkoja",
        "grams": 320,
        "kcal100": 235,
@@ -195,7 +156,7 @@
      "line": "Kotiruoka",
      "hours": "",
      "price": "3,10 €",
-     "title": "Kalapuikot, perunasose, kermaviilikastike",
+     "title": "Kalapuikkoja, perunasosetta ja Kermaviilikastiketta",
      "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
      "source": "sodexo"
     },
@@ -300,6 +261,57 @@
      "price": "",
      "url": "https://juvenes.fi/twist/",
      "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Rapeaa seitifilettä",
+       "grams": 220,
+       "kcal100": 207,
+       "protein100": 15.1,
+       "estimated": false,
+       "fat100": 8.9,
+       "carbs100": 16.2,
+       "salt100": 0.7
+      },
+      {
+       "name": "Tartarjogurttia",
+       "grams": 50,
+       "kcal100": 90,
+       "protein100": 3.2,
+       "estimated": false,
+       "fat100": 3.9,
+       "carbs100": 8.4,
+       "salt100": 0.8
+      },
+      {
+       "name": "Perunamuusia",
+       "grams": 150,
+       "kcal100": 85,
+       "protein100": 1.6,
+       "estimated": false,
+       "fat100": 1.9,
+       "carbs100": 15.1,
+       "salt100": 0.3
+      }
+     ],
+     "kcal": 628,
+     "protein": 37,
+     "estimated": false,
+     "fat": 24.4,
+     "fatPartial": false,
+     "carbs": 62.5,
+     "carbsPartial": false,
+     "salt": 2.4,
+     "saltPartial": false,
+     "restaurant": "Rentukka",
+     "operator": "Semma",
+     "campus": "Muut",
+     "line": "Lounas",
+     "hours": "11:00–15:00",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
+     "source": "semma"
     },
     {
      "components": [
@@ -473,7 +485,7 @@
      "line": "Vegaanin lounas",
      "hours": "",
      "price": "3,10 €",
-     "title": "Vegaaninen juures-stroganoff ja perunaa",
+     "title": "Vegaaninen juures-stroganoff",
      "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
      "source": "sodexo"
     },
@@ -754,6 +766,47 @@
     {
      "components": [
       {
+       "name": "Chili con Carnea jauhelihasta",
+       "grams": 220,
+       "kcal100": 77,
+       "protein100": 6.2,
+       "estimated": false,
+       "fat100": 2.6,
+       "carbs100": 7.5,
+       "salt100": 0.8
+      },
+      {
+       "name": "Tummaa riisiä",
+       "grams": 150,
+       "kcal100": 143,
+       "protein100": 2.9,
+       "estimated": false,
+       "fat100": 1,
+       "carbs100": 30.3,
+       "salt100": null
+      }
+     ],
+     "kcal": 384,
+     "protein": 18,
+     "estimated": false,
+     "fat": 7.2,
+     "fatPartial": false,
+     "carbs": 62.0,
+     "carbsPartial": false,
+     "salt": 1.8,
+     "saltPartial": true,
+     "restaurant": "Rentukka",
+     "operator": "Semma",
+     "campus": "Muut",
+     "line": "Lounas",
+     "hours": "11:00–14:00",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
        "name": "Juures-voipapupyörykät",
        "grams": 140,
        "kcal100": 120,
@@ -884,6 +937,47 @@
      "title": "Jauhelihamakaronilaatikko",
      "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
      "source": "sodexo"
+    },
+    {
+     "components": [
+      {
+       "name": "Kasvisbolognesea",
+       "grams": 220,
+       "kcal100": 44,
+       "protein100": 2.4,
+       "estimated": false,
+       "fat100": 0.5,
+       "carbs100": 7.7,
+       "salt100": 0.8
+      },
+      {
+       "name": "Riisiä",
+       "grams": 150,
+       "kcal100": 142,
+       "protein100": 3.2,
+       "estimated": false,
+       "fat100": 0.2,
+       "carbs100": 31.3,
+       "salt100": null
+      }
+     ],
+     "kcal": 310,
+     "protein": 10,
+     "estimated": false,
+     "fat": 1.4,
+     "fatPartial": false,
+     "carbs": 63.9,
+     "carbsPartial": false,
+     "salt": 1.8,
+     "saltPartial": true,
+     "restaurant": "Rentukka",
+     "operator": "Semma",
+     "campus": "Muut",
+     "line": "Lounas",
+     "hours": "11:00–14:00",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
+     "source": "semma"
     },
     {
      "components": [
@@ -1368,6 +1462,86 @@
      "hours": "",
      "price": "3,10 €",
      "title": "Kasvis-fetatäyte tortillalle",
+     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
+     "source": "sodexo"
+    },
+    {
+     "components": [
+      {
+       "name": "Kermainen lohikeitto",
+       "grams": 350,
+       "kcal100": 60,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 210,
+     "protein": 10,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Nova",
+     "operator": "Sodexo",
+     "campus": "Sairaala Nova",
+     "line": "Keitto",
+     "hours": "",
+     "price": "3,10 €",
+     "title": "Kermainen lohikeitto",
+     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
+     "source": "sodexo"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Sunnuntai",
+   "meals": [
+    {
+     "components": [
+      {
+       "name": "Persiljakermaviilikastiketta",
+       "grams": 220,
+       "kcal100": 123,
+       "protein100": 2.6,
+       "estimated": false,
+       "fat100": 8.42,
+       "carbs100": 8.46,
+       "salt100": 0.7
+      },
+      {
+       "name": "Basmatiriisiä",
+       "grams": 150,
+       "kcal100": 150,
+       "protein100": 3.6,
+       "estimated": false,
+       "fat100": 0.48,
+       "carbs100": 32.02,
+       "salt100": 0.0
+      }
+     ],
+     "kcal": 496,
+     "protein": 11,
+     "estimated": false,
+     "fat": 19.2,
+     "fatPartial": false,
+     "carbs": 66.6,
+     "carbsPartial": false,
+     "salt": 1.5,
+     "saltPartial": false,
+     "restaurant": "Nova",
+     "operator": "Sodexo",
+     "campus": "Sairaala Nova",
+     "line": "Kotiruoka",
+     "hours": "",
+     "price": "3,10 €",
+     "title": "Linssikasvis täytetyt paprikat, kermaviilikastike, riisi",
      "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
      "source": "sodexo"
     },
