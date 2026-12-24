@@ -1,200 +1,6 @@
 {
- "generated": "2026-12-23T17:56+02:00",
+ "generated": "2026-12-24T12:11+02:00",
  "days": [
-  {
-   "date": "2026-12-23",
-   "weekday": "Keskiviikko",
-   "meals": [
-    {
-     "components": [
-      {
-       "name": "Burger broilerin fileepihvillä",
-       "grams": 220,
-       "kcal100": 167,
-       "protein100": 10.1,
-       "estimated": false,
-       "fat100": 7.97,
-       "carbs100": 13.33,
-       "salt100": 1.5
-      },
-      {
-       "name": "Juusto hampurilainen",
-       "grams": 80,
-       "kcal100": 284,
-       "protein100": 11.2,
-       "estimated": false,
-       "fat100": 18.78,
-       "carbs100": 15.12,
-       "salt100": 1.6
-      },
-      {
-       "name": "Ranskalaisia perunoita",
-       "grams": 150,
-       "kcal100": 152,
-       "protein100": 3.0,
-       "estimated": false,
-       "fat100": 4.5,
-       "carbs100": 23.5,
-       "salt100": 0.5
-      },
-      {
-       "name": "Ranch-kastiketta",
-       "grams": 50,
-       "kcal100": 420,
-       "protein100": 0.8,
-       "estimated": false,
-       "fat100": 44.11,
-       "carbs100": 5.33,
-       "salt100": 0.9
-      }
-     ],
-     "kcal": 1033,
-     "protein": 36,
-     "estimated": false,
-     "fat": 61.4,
-     "fatPartial": false,
-     "carbs": 79.3,
-     "carbsPartial": false,
-     "salt": 5.8,
-     "saltPartial": false,
-     "restaurant": "Nova",
-     "operator": "Sodexo",
-     "campus": "Sairaala Nova",
-     "line": "Grillistä",
-     "hours": "",
-     "price": "5,90 €",
-     "title": "Juustohampurilainen, ranskalaisia perunoita ja Broileriburgeri, ranskalaisia perunoita",
-     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
-     "source": "sodexo"
-    },
-    {
-     "components": [
-      {
-       "name": "Gratinoitua seitä",
-       "grams": 220,
-       "kcal100": 150,
-       "protein100": 7,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "perunaa",
-       "grams": 150,
-       "kcal100": 80,
-       "protein100": 2,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      },
-      {
-       "name": "kylmä kastike",
-       "grams": 50,
-       "kcal100": 110,
-       "protein100": 3,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 505,
-     "protein": 20,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Nova",
-     "operator": "Sodexo",
-     "campus": "Sairaala Nova",
-     "line": "Kotiruoka",
-     "hours": "",
-     "price": "3,10 €",
-     "title": "Gratinoitua seitä, perunaa ja kylmä kastike",
-     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
-     "source": "sodexo"
-    },
-    {
-     "components": [
-      {
-       "name": "Soija-maapähkinä ratatouillea",
-       "grams": 220,
-       "kcal100": 72,
-       "protein100": 5.4,
-       "estimated": false,
-       "fat100": 2.79,
-       "carbs100": 5.09,
-       "salt100": 0.8
-      },
-      {
-       "name": "Riisiä",
-       "grams": 150,
-       "kcal100": 114,
-       "protein100": 2.5,
-       "estimated": false,
-       "fat100": 0.52,
-       "carbs100": 24.58,
-       "salt100": 0.4
-      }
-     ],
-     "kcal": 329,
-     "protein": 16,
-     "estimated": false,
-     "fat": 6.9,
-     "fatPartial": false,
-     "carbs": 48.1,
-     "carbsPartial": false,
-     "salt": 2.4,
-     "saltPartial": false,
-     "restaurant": "Nova",
-     "operator": "Sodexo",
-     "campus": "Sairaala Nova",
-     "line": "Vegaanin lounas",
-     "hours": "",
-     "price": "3,10 €",
-     "title": "Soija maapähkinä ratatouille ja riisi",
-     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
-     "source": "sodexo"
-    },
-    {
-     "components": [
-      {
-       "name": "Porkkana savujuustokeitto",
-       "grams": 350,
-       "kcal100": 60,
-       "protein100": 3,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 210,
-     "protein": 10,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Nova",
-     "operator": "Sodexo",
-     "campus": "Sairaala Nova",
-     "line": "Aspretosta kasviskeitto",
-     "hours": "",
-     "price": "3,10 €",
-     "title": "Porkkana savujuustokeitto",
-     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
-     "source": "sodexo"
-    }
-   ]
-  },
   {
    "date": "2026-12-24",
    "weekday": "Torstai",
@@ -227,7 +33,7 @@
      "line": "Kotiruoka",
      "hours": "",
      "price": "3,10 €",
-     "title": "Paneroitua tofua, punajuuripihvit, broileria punaviinikastikkeessa, porkkanalaatikkoa",
+     "title": "Paneroitua tofua, punajuuripihvit, porkkanalaatikkoa",
      "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
      "source": "sodexo"
     },
@@ -1032,6 +838,282 @@
      "hours": "",
      "price": "3,10 €",
      "title": "Herkkusienikeitto",
+     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
+     "source": "sodexo"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Keskiviikko",
+   "meals": [
+    {
+     "components": [
+      {
+       "name": "Burger broilerin fileepihvillä",
+       "grams": 220,
+       "kcal100": 167,
+       "protein100": 10.1,
+       "estimated": false,
+       "fat100": 7.97,
+       "carbs100": 13.33,
+       "salt100": 1.5
+      },
+      {
+       "name": "Juusto hampurilainen",
+       "grams": 80,
+       "kcal100": 284,
+       "protein100": 11.2,
+       "estimated": false,
+       "fat100": 18.78,
+       "carbs100": 15.12,
+       "salt100": 1.6
+      },
+      {
+       "name": "Ranskalaisia perunoita",
+       "grams": 150,
+       "kcal100": 152,
+       "protein100": 3.0,
+       "estimated": false,
+       "fat100": 4.5,
+       "carbs100": 23.5,
+       "salt100": 0.5
+      },
+      {
+       "name": "Ranch-kastiketta",
+       "grams": 50,
+       "kcal100": 420,
+       "protein100": 0.8,
+       "estimated": false,
+       "fat100": 44.11,
+       "carbs100": 5.33,
+       "salt100": 0.9
+      }
+     ],
+     "kcal": 1033,
+     "protein": 36,
+     "estimated": false,
+     "fat": 61.4,
+     "fatPartial": false,
+     "carbs": 79.3,
+     "carbsPartial": false,
+     "salt": 5.8,
+     "saltPartial": false,
+     "restaurant": "Nova",
+     "operator": "Sodexo",
+     "campus": "Sairaala Nova",
+     "line": "Grillistä",
+     "hours": "",
+     "price": "5,90 €",
+     "title": "Juustohampurilainen, ranskalaisia perunoita ja Broileriburgeri, ranskalaisia perunoita",
+     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
+     "source": "sodexo"
+    },
+    {
+     "components": [
+      {
+       "name": "Aasialainen kalapihvi",
+       "grams": 220,
+       "kcal100": 230,
+       "protein100": 17.6,
+       "estimated": false,
+       "fat100": 13.3,
+       "carbs100": 9.3,
+       "salt100": 1
+      },
+      {
+       "name": "Wasabilla maustettua hernejogurttia",
+       "grams": 50,
+       "kcal100": 101,
+       "protein100": 4,
+       "estimated": false,
+       "fat100": 4.4,
+       "carbs100": 7.7,
+       "salt100": 0.7
+      },
+      {
+       "name": "Paahdettua perunaa",
+       "grams": 150,
+       "kcal100": 100,
+       "protein100": 2,
+       "estimated": false,
+       "fat100": 1.5,
+       "carbs100": 19.1,
+       "salt100": 0.4
+      }
+     ],
+     "kcal": 706,
+     "protein": 44,
+     "estimated": false,
+     "fat": 33.7,
+     "fatPartial": false,
+     "carbs": 53.0,
+     "carbsPartial": false,
+     "salt": 3.2,
+     "saltPartial": false,
+     "restaurant": "Rentukka",
+     "operator": "Semma",
+     "campus": "Muut",
+     "line": "Lounas",
+     "hours": "11:00–15:00",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Kukkoa viinissä",
+       "grams": 220,
+       "kcal100": 85,
+       "protein100": 2.2,
+       "estimated": false,
+       "fat100": 3.14,
+       "carbs100": 11.98,
+       "salt100": 0.9
+      },
+      {
+       "name": "Basmatiriisiä",
+       "grams": 150,
+       "kcal100": 150,
+       "protein100": 3.6,
+       "estimated": false,
+       "fat100": 0.48,
+       "carbs100": 32.02,
+       "salt100": 0.0
+      }
+     ],
+     "kcal": 412,
+     "protein": 10,
+     "estimated": false,
+     "fat": 7.6,
+     "fatPartial": false,
+     "carbs": 74.4,
+     "carbsPartial": false,
+     "salt": 2.0,
+     "saltPartial": false,
+     "restaurant": "Nova",
+     "operator": "Sodexo",
+     "campus": "Sairaala Nova",
+     "line": "Kotiruoka",
+     "hours": "",
+     "price": "3,10 €",
+     "title": "Kukkoa viinissä ja riisi",
+     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
+     "source": "sodexo"
+    },
+    {
+     "components": [
+      {
+       "name": "Chili con Vege Unlimited® jauhismurusta",
+       "grams": 220,
+       "kcal100": 78,
+       "protein100": 6.7,
+       "estimated": false,
+       "fat100": 1.2,
+       "carbs100": 9.6,
+       "salt100": 0.8
+      },
+      {
+       "name": "Tummaa riisiä",
+       "grams": 150,
+       "kcal100": 143,
+       "protein100": 2.9,
+       "estimated": false,
+       "fat100": 1,
+       "carbs100": 30.3,
+       "salt100": null
+      }
+     ],
+     "kcal": 386,
+     "protein": 19,
+     "estimated": false,
+     "fat": 4.1,
+     "fatPartial": false,
+     "carbs": 66.6,
+     "carbsPartial": false,
+     "salt": 1.8,
+     "saltPartial": true,
+     "restaurant": "Rentukka",
+     "operator": "Semma",
+     "campus": "Muut",
+     "line": "Lounas",
+     "hours": "11:00–15:00",
+     "price": "",
+     "url": "https://www.semma.fi/ravintolat/muut/ravintola-rentukka/",
+     "source": "semma"
+    },
+    {
+     "components": [
+      {
+       "name": "Linssi-munakoisohöystöä",
+       "grams": 220,
+       "kcal100": 59,
+       "protein100": 3.3,
+       "estimated": false,
+       "fat100": 0.97,
+       "carbs100": 7.51,
+       "salt100": 0.9
+      },
+      {
+       "name": "Keitettyjä perunoita",
+       "grams": 150,
+       "kcal100": 75,
+       "protein100": 1.9,
+       "estimated": false,
+       "fat100": 0.1,
+       "carbs100": 15.5,
+       "salt100": 0.0
+      }
+     ],
+     "kcal": 243,
+     "protein": 10,
+     "estimated": false,
+     "fat": 2.3,
+     "fatPartial": false,
+     "carbs": 39.8,
+     "carbsPartial": false,
+     "salt": 2.0,
+     "saltPartial": false,
+     "restaurant": "Nova",
+     "operator": "Sodexo",
+     "campus": "Sairaala Nova",
+     "line": "Vegaanin lounas",
+     "hours": "",
+     "price": "3,10 €",
+     "title": "Linssi-munakoisohöystö ja perunaa",
+     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
+     "source": "sodexo"
+    },
+    {
+     "components": [
+      {
+       "name": "Punajuurikeitto",
+       "grams": 350,
+       "kcal100": 60,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 210,
+     "protein": 10,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Nova",
+     "operator": "Sodexo",
+     "campus": "Sairaala Nova",
+     "line": "Aspretosta kasviskeitto",
+     "hours": "",
+     "price": "3,10 €",
+     "title": "Punajuurikeitto",
      "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
      "source": "sodexo"
     }
