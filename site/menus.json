@@ -1,76 +1,6 @@
 {
- "generated": "2026-12-26T11:47+02:00",
+ "generated": "2026-12-27T12:07+02:00",
  "days": [
-  {
-   "date": "2026-12-26",
-   "weekday": "Lauantai",
-   "meals": [
-    {
-     "components": [
-      {
-       "name": "Kasvis-fetatäyte tortillalle",
-       "grams": 320,
-       "kcal100": 250,
-       "protein100": 11,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 800,
-     "protein": 35,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Nova",
-     "operator": "Sodexo",
-     "campus": "Sairaala Nova",
-     "line": "Kotiruoka",
-     "hours": "",
-     "price": "3,10 €",
-     "title": "Kasvis-fetatäyte tortillalle",
-     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
-     "source": "sodexo"
-    },
-    {
-     "components": [
-      {
-       "name": "Kermainen lohikeitto",
-       "grams": 350,
-       "kcal100": 60,
-       "protein100": 3,
-       "estimated": true,
-       "fat100": null,
-       "carbs100": null,
-       "salt100": null
-      }
-     ],
-     "kcal": 210,
-     "protein": 10,
-     "estimated": true,
-     "fat": null,
-     "fatPartial": false,
-     "carbs": null,
-     "carbsPartial": false,
-     "salt": null,
-     "saltPartial": false,
-     "restaurant": "Nova",
-     "operator": "Sodexo",
-     "campus": "Sairaala Nova",
-     "line": "Keitto",
-     "hours": "",
-     "price": "3,10 €",
-     "title": "Kermainen lohikeitto",
-     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
-     "source": "sodexo"
-    }
-   ]
-  },
   {
    "date": "2026-12-27",
    "weekday": "Sunnuntai",
@@ -113,7 +43,7 @@
      "line": "Kotiruoka",
      "hours": "",
      "price": "3,10 €",
-     "title": "Linssikasvis täytetyt paprikat, kermaviilikastike, riisi",
+     "title": "Linssi-feta-kasvis täytetyt paprikat, kermaviilikastike, riisi",
      "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
      "source": "sodexo"
     },
@@ -1301,6 +1231,76 @@
      "hours": "",
      "price": "3,10 €",
      "title": "Kermainen lohikeitto",
+     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
+     "source": "sodexo"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Lauantai",
+   "meals": [
+    {
+     "components": [
+      {
+       "name": "Kasvispihvejä",
+       "grams": 320,
+       "kcal100": 136,
+       "protein100": 5.6,
+       "estimated": false,
+       "fat100": 6.05,
+       "carbs100": 12.29,
+       "salt100": 0.9
+      }
+     ],
+     "kcal": 435,
+     "protein": 18,
+     "estimated": false,
+     "fat": 19.4,
+     "fatPartial": false,
+     "carbs": 39.3,
+     "carbsPartial": false,
+     "salt": 2.9,
+     "saltPartial": false,
+     "restaurant": "Nova",
+     "operator": "Sodexo",
+     "campus": "Sairaala Nova",
+     "line": "Kotiruoka",
+     "hours": "",
+     "price": "3,10 €",
+     "title": "Kasvispihvejä",
+     "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
+     "source": "sodexo"
+    },
+    {
+     "components": [
+      {
+       "name": "Kermainen kanakeitto",
+       "grams": 350,
+       "kcal100": 60,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 210,
+     "protein": 10,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Nova",
+     "operator": "Sodexo",
+     "campus": "Sairaala Nova",
+     "line": "Keitto",
+     "hours": "",
+     "price": "3,10 €",
+     "title": "Kermainen kanakeitto",
      "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
      "source": "sodexo"
     }
