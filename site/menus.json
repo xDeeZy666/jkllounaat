@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T12:48+02:00",
+ "generated": "2026-12-29T18:42+02:00",
  "days": [
   {
    "date": "2026-12-29",
@@ -1024,6 +1024,98 @@
    "date": "2027-01-04",
    "weekday": "Maanantai",
    "meals": [
+    {
+     "components": [
+      {
+       "name": "Kasvisstroganoff",
+       "grams": 250,
+       "kcal100": 130,
+       "protein100": 9,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Riisiä",
+       "grams": 195,
+       "kcal100": 130,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 578,
+     "protein": 28,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Cube",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Kasvislounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/cube/",
+     "source": "jamix"
+    },
+    {
+     "components": [
+      {
+       "name": "Kirjolohipihvit Välimeren tapaan",
+       "grams": 120,
+       "kcal100": 190,
+       "protein100": 18,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Sitruuna-jogurttikastiketta",
+       "grams": 50,
+       "kcal100": 120,
+       "protein100": 3,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "Paahdettuja perunoita",
+       "grams": 186,
+       "kcal100": 130,
+       "protein100": 2,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      }
+     ],
+     "kcal": 530,
+     "protein": 27,
+     "estimated": true,
+     "fat": null,
+     "fatPartial": false,
+     "carbs": null,
+     "carbsPartial": false,
+     "salt": null,
+     "saltPartial": false,
+     "restaurant": "Cube",
+     "operator": "Juvenes",
+     "campus": "JAMK",
+     "line": "Lounas",
+     "hours": "",
+     "price": "",
+     "url": "https://juvenes.fi/cube/",
+     "source": "jamix"
+    },
     {
      "components": [
       {
