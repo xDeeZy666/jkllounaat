@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T12:40+02:00",
+ "generated": "2026-12-31T18:39+02:00",
  "days": [
   {
    "date": "2026-12-31",
@@ -345,24 +345,44 @@
     {
      "components": [
       {
-       "name": "Kasvispihvejä",
-       "grams": 320,
-       "kcal100": 136,
-       "protein100": 5.6,
-       "estimated": false,
-       "fat100": 6.05,
-       "carbs100": 12.29,
-       "salt100": 0.9
+       "name": "Babapyörykkä",
+       "grams": 220,
+       "kcal100": 150,
+       "protein100": 7,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "paahdettua perunaa",
+       "grams": 150,
+       "kcal100": 130,
+       "protein100": 2,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
+      },
+      {
+       "name": "aioli",
+       "grams": 50,
+       "kcal100": 350,
+       "protein100": 1,
+       "estimated": true,
+       "fat100": null,
+       "carbs100": null,
+       "salt100": null
       }
      ],
-     "kcal": 435,
-     "protein": 18,
-     "estimated": false,
-     "fat": 19.4,
+     "kcal": 700,
+     "protein": 19,
+     "estimated": true,
+     "fat": null,
      "fatPartial": false,
-     "carbs": 39.3,
+     "carbs": null,
      "carbsPartial": false,
-     "salt": 2.9,
+     "salt": null,
      "saltPartial": false,
      "restaurant": "Nova",
      "operator": "Sodexo",
@@ -370,7 +390,7 @@
      "line": "Kotiruoka",
      "hours": "",
      "price": "3,10 €",
-     "title": "Kasvispihvejä",
+     "title": "Babapyörykkä, paahdettua perunaa, aioli",
      "url": "https://www.sodexo.fi/ravintolat/ravintola-nova",
      "source": "sodexo"
     },
